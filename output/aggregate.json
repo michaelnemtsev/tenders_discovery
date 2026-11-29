@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "runs": [
     "2026-06-25",
     "2026-06-26",
@@ -158,39 +158,38 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-28",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
-  "run_count": 158,
+  "run_count": 159,
   "first_run": "2026-06-25",
-  "latest_run": "2026-11-29",
-  "latest_coverage_summary": "WebSearch-only discovery run under the same persistent hard egress block as every prior run (a fresh WebFetch to https://www.tenders.gov.au/atm again returned getaddrinfo ENOTFOUND: buyer tender hosts are outside the session's allowed network domains), so no buyer-originated detail page, RSS/JSON feed, API or tender document could be opened and every captured tender is effectively headline-level. Notably, this run returned MORE live buyer-originated data than most recent runs: buy.nsw and Tenders WA both surfaced real current listings via WebSearch (prior runs got only demo/template pages from buy.nsw), and Buying for Victoria, NT QTOL and ACT Tenders were again rich. Tier 1 swept across AusTender, buy.nsw, Buying for Victoria, QTenders/VendorPanel (Qld), Tenders WA, Tenders SA, Tenders Tasmania, NT QTOL and ACT Tenders. All 32 prior opportunities were carried forward (none had closed as at the run date); several NT and ACT items were explicitly re-observed as still open and two carried-forward ACT entries (39273-RFT-001 Group Centre Upgrades Design Services; PICH0008972 Tumour Localisation System) had their full titles/buyers resolved this run. Twenty-three genuinely new opportunities were captured: 1 ACT (PISL0012798 Whitlam 4B prequalification), 1 NT (T26-1403 Tennant Creek Hospital CT scanner — with real deliverables from the detail-page snippet), 5 Victorian (State Trustees ERMS; FRV emergency generators; FRV HVAC maintenance; Southern Rural Water Glenmaggie Dam scour; Southern Rural Water Blue Rock Tower roof), 9 NSW via buy.nsw (Maitland Courthouse scaffold; Tallowa Dam remediation; Legacy Mines system build; NSW Health PBX RFI; Southern NSW reactive maintenance; Gingham Watercourse culverts RFT-2018830; Yarrol/Munwonga crossings RFT-2018572; Bradfield creative producer services BDA001501; TfNSW Macquarie St Windsor), 3 WA (RWWA Kalgoorlie track lighting; UWA autoclave EOI; PROMSA26221 PTS cable upgrade), 1 SA (EDU053378 student-disability transport — stale-flagged), 2 local-government via VendorPanel (Bundaberg TEN/3098 road rehabilitation; Moree Plains RFT 27/14 water play — stale-flagged), and 1 Commonwealth (DFAT-1064 Timor-Leste labour mobility REOI — stale-flagged). Tier 2 GBEs (Sydney Water, Melbourne Water, Transgrid, Ausgrid) were sampled — all either already closed or route via Zycus/registration-gated portals; Southern Rural Water, Fire Rescue Victoria, State Trustees and Racing & Wagering WA were captured as four NEW buyer-originated sources. Tier 3 (mandatory): SAP Ariba Discovery and major buyers BHP/Rio Tinto/Woodside/Fortescue were queried; all open RFx remain login-gated or visible only via aggregators, so no corporate tender was captured and the portals are recorded in discovered_sources. Out-of-scope items (Qld CLR2026-2 coal-exploration tenure allocation; ACT Watson/Kingston land-block sale RFTs) were deliberately excluded as land/tenure disposals, not procurement.",
+  "latest_run": "2026-11-30",
+  "latest_coverage_summary": "WebSearch-only discovery run under the same persistent hard egress block as every prior run (a fresh WebFetch to https://www.tenders.gov.au/atm again returned getaddrinfo ENOTFOUND — buyer tender hosts remain outside the session's allowed network domains), so no buyer-originated detail page, RSS/JSON feed, API or tender document could be opened; every captured tender is effectively headline-level. Search indices were noticeably stale this run (AusTender, buy.nsw, Buying for Victoria and Tenders WA snapshots mostly resolved to Oct-2026 or earlier), so few genuinely-new buyer-originated listings with confirmable December closings could be surfaced. Tier 1 was swept across AusTender, buy.nsw, Buying for Victoria, QTenders/VendorPanel (Qld), Tenders WA, Tenders SA, Tenders Tasmania, NT QTOL and Tenders ACT. All 55 prior opportunities were carried forward — none had closed as at the run date (earliest closings are 1-Dec-2026). Two genuinely new opportunities were captured, both ACT and both buyer-originated from the Tenders ACT open list: PIDC0014871 (Digital Canberra ICT/telecoms RFT, closing 11-Dec-2026) and SL20260630 (Suburban Land Agency RFT, closing 1-Dec-2026). NT QTOL and Tenders ACT again returned the richest results and reconfirmed many carried NT/ACT items as still open. Tier 2 GBEs (Sydney Water, Melbourne Water, Transgrid, SA Water, Western Power, Power & Water) were sampled — all either already closed, select-bid, or route via registration-gated portals; Western Power surfaced a buyer-originated ICT EOI (WS5393526308) with no legible closing date and is recorded as a new source signal. Tier 3 corporate (SAP Ariba Discovery, Woolworths, Coles, Wesfarmers, BHP, Rio Tinto, Woodside) returned no publicly-visible open RFx — all login/registration-gated — so no corporate tender was captured; portals remain recorded in discovered_sources.",
   "latest_run_metadata": {
-    "run_date": "2026-11-29",
-    "coverage_summary": "WebSearch-only discovery run under the same persistent hard egress block as every prior run (a fresh WebFetch to https://www.tenders.gov.au/atm again returned getaddrinfo ENOTFOUND: buyer tender hosts are outside the session's allowed network domains), so no buyer-originated detail page, RSS/JSON feed, API or tender document could be opened and every captured tender is effectively headline-level. Notably, this run returned MORE live buyer-originated data than most recent runs: buy.nsw and Tenders WA both surfaced real current listings via WebSearch (prior runs got only demo/template pages from buy.nsw), and Buying for Victoria, NT QTOL and ACT Tenders were again rich. Tier 1 swept across AusTender, buy.nsw, Buying for Victoria, QTenders/VendorPanel (Qld), Tenders WA, Tenders SA, Tenders Tasmania, NT QTOL and ACT Tenders. All 32 prior opportunities were carried forward (none had closed as at the run date); several NT and ACT items were explicitly re-observed as still open and two carried-forward ACT entries (39273-RFT-001 Group Centre Upgrades Design Services; PICH0008972 Tumour Localisation System) had their full titles/buyers resolved this run. Twenty-three genuinely new opportunities were captured: 1 ACT (PISL0012798 Whitlam 4B prequalification), 1 NT (T26-1403 Tennant Creek Hospital CT scanner — with real deliverables from the detail-page snippet), 5 Victorian (State Trustees ERMS; FRV emergency generators; FRV HVAC maintenance; Southern Rural Water Glenmaggie Dam scour; Southern Rural Water Blue Rock Tower roof), 9 NSW via buy.nsw (Maitland Courthouse scaffold; Tallowa Dam remediation; Legacy Mines system build; NSW Health PBX RFI; Southern NSW reactive maintenance; Gingham Watercourse culverts RFT-2018830; Yarrol/Munwonga crossings RFT-2018572; Bradfield creative producer services BDA001501; TfNSW Macquarie St Windsor), 3 WA (RWWA Kalgoorlie track lighting; UWA autoclave EOI; PROMSA26221 PTS cable upgrade), 1 SA (EDU053378 student-disability transport — stale-flagged), 2 local-government via VendorPanel (Bundaberg TEN/3098 road rehabilitation; Moree Plains RFT 27/14 water play — stale-flagged), and 1 Commonwealth (DFAT-1064 Timor-Leste labour mobility REOI — stale-flagged). Tier 2 GBEs (Sydney Water, Melbourne Water, Transgrid, Ausgrid) were sampled — all either already closed or route via Zycus/registration-gated portals; Southern Rural Water, Fire Rescue Victoria, State Trustees and Racing & Wagering WA were captured as four NEW buyer-originated sources. Tier 3 (mandatory): SAP Ariba Discovery and major buyers BHP/Rio Tinto/Woodside/Fortescue were queried; all open RFx remain login-gated or visible only via aggregators, so no corporate tender was captured and the portals are recorded in discovered_sources. Out-of-scope items (Qld CLR2026-2 coal-exploration tenure allocation; ACT Watson/Kingston land-block sale RFTs) were deliberately excluded as land/tenure disposals, not procurement.",
-    "sources_checked": 20,
-    "tenders_found": 55,
-    "new_sources_found": 4,
-    "entries_pending_detail": 54,
+    "run_date": "2026-11-30",
+    "coverage_summary": "WebSearch-only discovery run under the same persistent hard egress block as every prior run (a fresh WebFetch to https://www.tenders.gov.au/atm again returned getaddrinfo ENOTFOUND — buyer tender hosts remain outside the session's allowed network domains), so no buyer-originated detail page, RSS/JSON feed, API or tender document could be opened; every captured tender is effectively headline-level. Search indices were noticeably stale this run (AusTender, buy.nsw, Buying for Victoria and Tenders WA snapshots mostly resolved to Oct-2026 or earlier), so few genuinely-new buyer-originated listings with confirmable December closings could be surfaced. Tier 1 was swept across AusTender, buy.nsw, Buying for Victoria, QTenders/VendorPanel (Qld), Tenders WA, Tenders SA, Tenders Tasmania, NT QTOL and Tenders ACT. All 55 prior opportunities were carried forward — none had closed as at the run date (earliest closings are 1-Dec-2026). Two genuinely new opportunities were captured, both ACT and both buyer-originated from the Tenders ACT open list: PIDC0014871 (Digital Canberra ICT/telecoms RFT, closing 11-Dec-2026) and SL20260630 (Suburban Land Agency RFT, closing 1-Dec-2026). NT QTOL and Tenders ACT again returned the richest results and reconfirmed many carried NT/ACT items as still open. Tier 2 GBEs (Sydney Water, Melbourne Water, Transgrid, SA Water, Western Power, Power & Water) were sampled — all either already closed, select-bid, or route via registration-gated portals; Western Power surfaced a buyer-originated ICT EOI (WS5393526308) with no legible closing date and is recorded as a new source signal. Tier 3 corporate (SAP Ariba Discovery, Woolworths, Coles, Wesfarmers, BHP, Rio Tinto, Woodside) returned no publicly-visible open RFx — all login/registration-gated — so no corporate tender was captured; portals remain recorded in discovered_sources.",
+    "sources_checked": 21,
+    "tenders_found": 57,
+    "new_sources_found": 1,
+    "entries_pending_detail": 55,
     "gaps": [
-      "HARD EGRESS BLOCK (unchanged, re-tested this run): the session network policy denies all direct HTTPS to buyer tender hosts. A fresh WebFetch to https://www.tenders.gov.au/atm returned getaddrinfo ENOTFOUND, matching every prior run, so no buyer-originated detail page, RSS/JSON feed, API or tender document could be opened. Every tender this run is headline-level except NT T26-1403 (CT scanner), whose scope was legible in a buyer-originated detail-page search snippet. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are otherwise null. Restoring full discovery and deliverables extraction requires allowing the Tier 1/2/3 tender hosts in the session's network settings.",
-      "Several buy.nsw and Tenders WA captures (Tallowa Dam remediation; Legacy Mines system build; NSW Health PBX RFI; Southern NSW reactive maintenance; RWWA Kalgoorlie track lighting; UWA autoclave EOI) had no tender reference number legible in the WebSearch snippet, so dedup_keys are title/closing-based and may need reconciliation with the live portal reference once direct access is restored.",
-      "Tenders SA (EDU053378 student-disability transport): the SA portal snapshot was flagged ~381 days old, so the 'Open' status and 31 Dec 2026 closing date are unverified and may be stale. SA WebSearch is also frequently hijacked by South African results. Needs direct portal access to confirm.",
-      "DFAT-1064 (Timor-Leste Labour Mobility and Skills Support Program REOI): captured from DFAT's development procurement pipeline page, but the snapshot was flagged ~470 days old, which conflicts with a 16 Dec 2026 closing date — treat as unverified pending the live AusTender/DFAT record.",
-      "Moree Plains Shire Council RFT 27/14 (Kirkby Park Water Play): the VendorPanel listing's posted-age metadata ('1926 days ago') conflicts with the 14 Dec 2026 closing date; captured with a caveat, needs confirmation on the council site / VendorPanel.",
-      "Queensland: only aggregator-level (Helm) QTenders listings were legible (Queensland Rail, eHealth Queensland, Queensland Health, Queensland Fire Department closing early-mid December) — no buyer-originated QLD state opportunity with a confirmable reference/date could be captured directly. Qld coal-exploration tender CLR2026-2 was seen but excluded as a tenure allocation (not procurement). Deferred to a future run with direct QTenders access.",
-      "Tasmania: tenders.tas.gov.au snapshots were stale (Oct/Nov 2026 closings already passed); the only December-dated Tas item (NRE Tas 'Next Iconic Walk – Helicopter Services', 31 Dec 2026) appeared only on an aggregator and could not be confirmed on the buyer portal, so it was not captured.",
-      "Tier 2 GBEs sampled but not captured: Melbourne Water (Field Services Panel already closed 10 Nov 2026; routes via Zycus Supplier Network), Sydney Water (recent activity was awards/closed EOIs), Transgrid and Ausgrid (listings closed). No publicly-visible open GBE opportunity with a current closing date beyond the Victorian/WA ones already captured.",
-      "Aggregator-only signals NOT captured as confirmed tenders (buyer-originated source not reached): NSW Northern Sydney LHD specialist palliative-care equipment (closing 3 Dec 2026, Tenders on Time); WA PROMSA26222 Bambara Primary School covered-area upgrade (tenderwin); City of Canada Bay current tender (closing 4 Dec 2026, no legible reference/title). Recorded here as discovery signals only.",
-      "Carried-forward opportunities NOT individually re-verified against the live portals this run (egress block): WA FPC plantation RFP (no closing date), CSIRO RFT CSIRORFT2026031 (no closing date), AusTender DSARC alternate-energy managing-contractor ATM (no closing date), Brisbane City Council RFx (closing 2026-12-18 / 2026-12-11), WA Ports Kwinana Bulk Jetty EOI (2026-12-23), the three Victorian items carried from 2026-11-28 (T421508 Ports Victoria, T2026-0812 DEECA, RFT00000031 Mallee CMA), and NT QTOL fire-detection T26-1304. All believed still open (closing dates in the future or null) but carried from prior runs, not reconfirmed this run.",
-      "Tier 3 corporate RFx (SAP Ariba Discovery, BHP, Rio Tinto, Woodside, Fortescue) and construction subcontractor packages (EstimateOne) remain login-gated; portals recorded in discovered_sources but no individual opportunity could be read without an authenticated session. Invitation-only RFx (e.g. management-consultancy RFPs to shortlisted/panel suppliers) remain out of scope by design."
+      "HARD EGRESS BLOCK (unchanged, re-tested this run): the session network policy denies all direct HTTPS to buyer tender hosts. A fresh WebFetch to https://www.tenders.gov.au/atm returned getaddrinfo ENOTFOUND, matching every prior run, so no buyer-originated detail page, RSS/JSON feed, API or tender document could be opened. Every tender this run is headline-level (deliverables, requirements, evaluation criteria, contacts and most commercial fields are null). Restoring full discovery and deliverables extraction requires allowing the Tier 1/2/3 tender hosts in the session's network settings.",
+      "STALE SEARCH INDICES: this run the web-search snapshots for AusTender, buy.nsw, Buying for Victoria, Tenders WA, QTenders, Tenders SA and Tenders Tasmania mostly resolved to October 2026 or earlier, so very few new December-closing buyer-originated listings could be surfaced beyond what was already carried forward. The two new ACT items were the only genuinely-new confirmable captures.",
+      "ACT PIDC0014871 (Digital Canberra) and SL20260630 (Suburban Land Agency): captured headline-level from the Tenders ACT open-list snippet. PIDC0014871's exact buying directorate and SL20260630's published title/scope were not legible, so title/buyer fields are descriptive, not verbatim — needs portal access to confirm.",
+      "ACT 30995-RFT-420 (prequalification category R2/F5, closing 8-Dec-2026) appeared in the Tenders ACT snippet with no title or buyer legible; NOT captured as a tender to avoid fabricating scope. Deferred pending direct portal access.",
+      "Queensland: QTenders is migrating to VendorPanel; only aggregator-level or already-closed (Nov-2026) QLD listings were legible this run. No buyer-originated QLD state opportunity with a confirmable reference and December closing date could be captured. Deferred.",
+      "Tasmania: tenders.tas.gov.au snapshots were stale; the only fresh signal was Sorell Council C-27-T-004 (Mary Street) with a non-mandatory pre-tender meeting 17-Nov-2026 but no legible closing date — recorded as a signal only, not captured.",
+      "South Australia: SA search again partly hijacked by South African results; no buyer-originated SA state tender with a confirmable December closing could be surfaced beyond the carried EDU053378 (which itself remains unverified from a stale snapshot).",
+      "Tier 2 GBEs sampled but not captured: Sydney Water (recent activity award/closed), Melbourne Water (select-bid / Zycus), Transgrid & Ausgrid (closed), SA Water (old solar/battery notice), Water Corporation WA (select-bid), Power & Water NT (maintenance panel, expected release Jul-2026). Western Power had a live ICT EOI (WS5393526308) but no legible closing date — recorded as a new source, not a tender.",
+      "Tier 3 corporate RFx (SAP Ariba Discovery / SAP Business Network Discovery, Woolworths, Coles, Wesfarmers/Bunnings, BHP, Rio Tinto, Woodside, Fortescue) and construction subcontractor packages (EstimateOne) remain login/registration-gated; portals recorded in discovered_sources (access_method=portal-registration) but no individual opportunity was publicly visible without an authenticated session. Invitation-only RFx (e.g. management-consultancy RFPs to shortlisted/panel suppliers) remain out of scope by design.",
+      "Carried-forward opportunities were NOT individually re-verified against the live portals this run (egress block). All are believed still open (closing dates in the future or null) but are carried from prior runs, not reconfirmed. Previously-flagged unverified items (Tenders SA EDU053378 ~stale; DFAT-1064 Timor-Leste REOI ~stale; Moree Plains RFT 27/14 posted-age conflict; several buy.nsw/Tenders WA items with title-based dedup_keys) still need direct-portal confirmation once egress is restored."
     ],
     "recommended_seed_additions": [
-      "Southern Rural Water (srw.com.au) — Victorian rural water corporation (GBE) running buyer-originated RFx via Buying for Victoria; captured two current tenders this run. High confidence; pivot to sibling VIC water corporations.",
-      "Fire Rescue Victoria (frv.vic.gov.au) — Victorian emergency-services buyer publishing via Buying for Victoria; two current RFTs this run. High confidence.",
-      "State Trustees Limited (statetrustees.com.au) — Victorian state-owned trustee company (GBE); ICT RFP (ERMS) open via Buying for Victoria. Medium-high confidence.",
-      "Racing and Wagering WA (rwwa.com.au) — WA racing-industry statutory GBE publishing via Tenders WA. Medium confidence.",
-      "VendorPanel Public Tenders RSS feed (vendorpanel.com.au/PublicTendersRssV2.aspx?mode=all) — a machine-readable national local-government feed; prioritise for ingestion if the host is ever allowed through the egress policy.",
-      "NSW Resources / Bradfield Development Authority / NSW Public Works all publish via buy.nsw (already a known platform) — no new portal, but confirm buy.nsw is swept for buyer=Resources, Bradfield and Public Works each run now that the live listing is returning real data."
+      "Western Power (westernpower.com.au) — WA state-owned electricity network GBE publishing buyer-originated EOIs/RFx on its own site and via Tenders WA; live ICT managed-services EOI (WS5393526308) seen this run. Medium confidence; pivot to sibling WA GBEs (Synergy, Horizon Power, Water Corporation).",
+      "Suburban Land Agency (ACT) — ACT land-development GBE publishing RFx via Tenders ACT; captured SL20260630 this run. Confirm it is swept each run (buyer=Suburban Land Agency).",
+      "Tenders ACT 'Digital Canberra' ICT program (buyer=ACT Government under PIDCxxxxxxx references) — a recurring ACT ICT procurement stream worth sweeping each run.",
+      "VendorPanel Public Tenders RSS feed (vendorpanel.com.au/PublicTendersRssV2.aspx?mode=all) — machine-readable national local-government feed; prioritise for ingestion if the host is ever allowed through the egress policy.",
+      "Business Tasmania weekly tender opportunities update (business.tas.gov.au/grants-tasmania/tendering-opportunities) — aggregates AusGov Tenders, TasGov Tenders and Gateway by ICN; useful Tas discovery signal to then pivot to the buyer portal."
     ]
   },
   "months": [
@@ -221,7 +220,7 @@
     },
     {
       "month": "2026-11",
-      "new_tenders": 189,
+      "new_tenders": 191,
       "active_tenders": 0
     }
   ],
@@ -51459,7 +51458,7 @@
       "category": "Building services / fire systems maintenance",
       "category_codes": [],
       "procurement_type": "RFT",
-      "current_status": "open",
+      "current_status": "closing-soon",
       "description": "Repairs and maintenance of fire detection systems and associated equipment across NT Government assets in the Darwin and East Arnhem regions for a 36-month term.",
       "deliverables_summary": null,
       "key_deliverables": [],
@@ -51495,16 +51494,17 @@
       "detail_source": "",
       "reasoning": "Carried forward from prior runs; NT QTOL remains the richest live-detail Tier 1 source this run.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. A prior run tentatively matched this to tender number CIDC020-26; that match was INCORRECT — CIDC020-26 is a separate Territory Generation tender (see Channel Island synchronous condenser entry). This fire-detection tender has no reliably captured tender number. | 2026-11-27: re-confirmed still open in the buyer-originated WebSearch snapshot this run (closing date unchanged). | 2026-11-27: this run's QTOL snapshot ties the Darwin & East Arnhem fire-detection repair tender to ID T26-1304 (closing 3 Dec 2026). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-06",
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 6,
+      "seen_count": 7,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -53530,7 +53530,7 @@
       "detail_source": "",
       "reasoning": "Carried forward; re-confirmed this run via the WA Government media statement announcing the EOI. Buyer corrected to Fremantle Ports (operator of Kwinana Bulk Terminal), not Pilbara Ports.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Closing date 2026-12-23 was recorded in a prior run and was NOT reconfirmed this run (no closing date visible in the media statement); treat as unconfirmed. The facility is operated by Fremantle Ports. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-23",
         "2026-11-24",
@@ -53538,9 +53538,10 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 7,
+      "seen_count": 8,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -53560,7 +53561,7 @@
       "category": "Health program management / international development",
       "category_codes": [],
       "procurement_type": "RFT",
-      "current_status": "open",
+      "current_status": "closing-soon",
       "description": "DFAT is approaching the market for a managing contractor to deliver the PNG Health Program ENABLE, providing enhanced national health advice, support to the bilateral partnership, and learning and evidence functions. Work is expected to commence in 2027 for an initial five-year term.",
       "deliverables_summary": null,
       "key_deliverables": [],
@@ -53597,7 +53598,7 @@
       "detail_source": "",
       "reasoning": "Carried forward from recent runs; re-confirmed Open this run via DFAT's own ENABLE business notice and a DevelopmentAid listing showing Status: Open, last updated 5 Nov 2026. | 2026-11-29: re-observed on DFAT's development procurement pipeline this run (DFAT-1113 listed closing 1 Dec 2026).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Closing date 2026-12-01 was recorded in a prior run and could NOT be re-verified against the live AusTender ATM record this run; treat the closing date as unconfirmed. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-23",
         "2026-11-24",
@@ -53605,9 +53606,10 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 7,
+      "seen_count": 8,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -53662,15 +53664,16 @@
       "detail_source": "",
       "reasoning": "Carried forward; re-confirmed this run directly in the NT QTOL current-tender listing with closing 16/12/2026 2:00 PM ACST.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-27: re-confirmed still open in the buyer-originated WebSearch snapshot this run (closing date unchanged). | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -53726,15 +53729,16 @@
       "detail_source": "",
       "reasoning": "Carried forward; re-confirmed in the NT QTOL current list with closing 10/12/2026 2:00 PM ACST. | 2026-11-29: re-observed as still open in this run's NT QTOL snapshot (comprehensive lift repairs & maintenance, 36 months, All of NT, closing 11/12/2026 2:00 PM ACST).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-27: re-confirmed still open in the buyer-originated WebSearch snapshot this run (closing date unchanged). | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -53790,15 +53794,16 @@
       "detail_source": "",
       "reasoning": "Carried forward; re-confirmed and enriched this run — the NT QTOL listing shows tender number NTG26-0127, buyer Dept of Lands, Planning and Environment, and a 36-month term. | 2026-11-29: re-observed as still open in NT QTOL snapshot (aerial photography & LiDAR supply, 36 months, closing 9/12/2026 2:00 PM ACST — note closing date shown as 9 Dec this run vs 8 Dec previously).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Tender number NTG26-0127 newly matched this run. | 2026-11-27: re-confirmed still open in the buyer-originated WebSearch snapshot this run (closing date unchanged). | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -53853,15 +53858,16 @@
       "detail_source": "",
       "reasoning": "Carried forward; re-confirmed in the NT QTOL current list (closing 08/12/2026), now attributed to the Dept of Corporate and Digital Development with a 60-month term. | 2026-11-29: re-observed as still open in NT QTOL snapshot (vehicle rental services, 60 months, closing 8/12/2026 2:00 PM ACST).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -53917,15 +53923,16 @@
       "detail_source": "",
       "reasoning": "Carried forward from last run; has an official AusTender ATM record (could not be opened this run due to the egress block).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. An aggregator (australiantenders.com.au, ID 630837) indicated an estimated value of ~A$80M and a closing date around 17 Dec 2026; these are UNVERIFIED and deliberately not placed in the value/closing_date fields. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -53982,14 +53989,15 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced directly in the NT QTOL current-tender listing (RFT0763, Power and Water Corporation).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54045,14 +54053,15 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (T26-1246). | 2026-11-29: re-observed as still open in this run's NT QTOL buyer-originated snapshot (closing 10/12/2026 2:00 PM ACST confirmed).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-27: re-confirmed still open in the buyer-originated WebSearch snapshot this run (closing date unchanged). | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54108,14 +54117,15 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (T26-1225).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-27: re-confirmed still open in the buyer-originated WebSearch snapshot this run (closing date unchanged). | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54170,14 +54180,15 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (T26-1400).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-27: re-confirmed still open in the buyer-originated WebSearch snapshot this run (closing date unchanged). | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54234,14 +54245,15 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (CIDC020-26, Territory Generation). Corrects a prior run that mislabelled CIDC020-26 as the NT fire-detection tender.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-27: re-confirmed still open in the buyer-originated WebSearch snapshot this run (closing date unchanged). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54300,14 +54312,15 @@
       "detail_source": "",
       "reasoning": "New this run — WA Government announcement (3 Nov 2026) for an FPC RFP for plantation establishment services; directs respondents to Tenders WA.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Deliverables summary is taken from the public WA Government announcement text, not the Tenders WA detail document (which could not be opened). Closing date not published in the announcement. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54362,14 +54375,15 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the ACT Tenders open-tenders listing (PICH0008972). | 2026-11-29: re-observed on the ACT Tenders open listing; title resolved this run as 'Tumour Localisation System' (Canberra Health Services), closing 8 Dec 2026. This confirms PICH0008972 is a distinct Canberra Health Services medical-equipment RFT.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Title is a generalisation from the listing snapshot; the specific equipment category was not fully visible. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-27: this run's ACT Tenders snapshot shows the Canberra Health Services medical-equipment RFT carries ID 30995-RFT-420 (closing Tue 08 Dec 2026, 2:00pm); prior-run ID 'PICH0008972' appears to have been a mis-read. dedup_key retained for cross-run continuity. | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54425,14 +54439,15 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the ACT Tenders open-tenders listing (52652-RFT-002), flagged restricted/prequalification.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Listed as a restricted/selective tender; full detail requires sign-in on ACT Tenders. | 2026-11-27: re-confirmed still open in the buyer-originated WebSearch snapshot this run (closing date unchanged). | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54489,14 +54504,15 @@
       "detail_source": "",
       "reasoning": "New this run — appeared on the Brisbane City Council current-tenders page (RFx Doc115483155).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Full tender documents require registration on the council supplier portal. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54554,14 +54570,15 @@
       "detail_source": "",
       "reasoning": "New this run — appeared on the Brisbane City Council current-tenders page (RFx Doc118000917).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Full tender documents require registration on the council supplier portal. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54618,14 +54635,15 @@
       "detail_source": "",
       "reasoning": "New this run — identified from a CSIRO Public Interest Certificate (dated 14 Oct 2026) naming AusTender ID CSIRORFT2026031 as an open RFT.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Closing date is set in the tender documents (not in the public interest certificate) and could not be retrieved; left null. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54684,13 +54702,14 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the ACT Tenders open-tenders listing (39215-RFT-400). UNSPSC split 72000000 Building & Facility Construction/Maintenance (80%) and 72102902 Landscaping services (20%); prequalification categories CL and F2, released 16 Nov 2026, closing 11 Dec 2026 2:00pm.",
       "notes": "Headline-level only: the session network policy again blocked all direct HTTPS to buyer tender hosts (WebFetch to www.tenders.gov.au returned DNS ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. UNSPSC codes and prequalification categories (CL, F2) were visible in the listing snapshot; the precise project title/scope was not fully visible and the general-form title here is derived from the UNSPSC categories. Contact email is the Tenders ACT generic inbox per the standard ACT short-form RFT template, not a tender-specific contact. | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 3,
+      "seen_count": 4,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54746,13 +54765,14 @@
       "detail_source": "",
       "reasoning": "New this run — QTOL WebSearch snapshot (incl. the QTOL Christmas/New Year closing-dates page) identifies T26-1326 as a Victoria Highway consultancy closing 13 January 2027. Related Victoria Highway pavement-design packages (123-130km, 136-146km) appeared only via aggregator australiantenders.com.au and were NOT captured.",
       "notes": "Headline-level only: the session network policy again blocked all direct HTTPS to buyer tender hosts (WebFetch to www.tenders.gov.au returned DNS ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Closing date (13 Jan 2027) comes from the QTOL holiday-schedule snapshot; the tender's own scope, deliverables and exact closing time could not be opened and remain unverified. tender_url points to a QTOL detail path surfaced in search and should be confirmed on the live portal. | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 3,
+      "seen_count": 4,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54807,12 +54827,13 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced directly in the NT QTOL current-tender listing (T26-1280, closing 10/12/2026).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54868,12 +54889,13 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (NTG25-0223, Dept of Health, closing 18/12/2026). | 2026-11-29: re-observed as still open in NT QTOL / NT Health snapshot (dental consumables panel, 60-month term, All of NT, closing 18/12/2026 2:00 PM ACST).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54929,12 +54951,13 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (OSM013-26, Territory Generation, closing 13/01/2027 after the QTOL Christmas/New-Year break).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54990,12 +55013,13 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (T26-1376, closing 13/01/2027 after the QTOL Christmas/New-Year break).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55048,12 +55072,13 @@
       "detail_source": "",
       "reasoning": "New this run — appeared in the ACT Tenders open-tenders listing (38576-DOC-001, released 12 Nov 2026, closing 10 Dec 2026).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Only the reference number and release/closing dates were legible in the buyer-originated snapshot; the tender title, buying directorate, category and scope could not be resolved (detail page behind the egress block). Title field holds the reference number as a placeholder — not a fabricated description. | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55109,12 +55134,13 @@
       "detail_source": "",
       "reasoning": "New this run — appeared in the ACT Tenders open-tenders listing (39363-DOC-002, released 9 Nov 2026, closing 8 Dec 2026, restricted to prequalification category CE or CEC).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Only the reference number, prequalification restriction (CE/CEC) and release/closing dates were legible in the buyer-originated snapshot; the full title and scope could not be resolved (detail page behind the egress block). Title field summarises the visible metadata — scope is not fabricated. | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55171,12 +55197,13 @@
       "detail_source": "",
       "reasoning": "New this run — appeared in the ACT Tenders open-tenders listing (39273-RFT-001, released 11 Nov 2026, closing 8 Dec 2026, prequalification category CLA or CEC). | 2026-11-29: re-observed on the ACT Tenders open listing; full title (Group Centre Upgrades, Design Services Packages 1 & 2) and buying directorate (City and Environment) resolved this run from the buyer-originated listing. Closing 8 Dec 2026 2:00 PM confirmed.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Only the reference number, prequalification restriction (CLA/CEC) and release/closing dates were legible in the buyer-originated snapshot; the full title and scope could not be resolved (detail page behind the egress block). Title field summarises the visible metadata — scope is not fabricated. | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55230,12 +55257,13 @@
       "detail_source": "",
       "reasoning": "New this run — appeared in the ACT Tenders open-tenders listing (39215-RFT-200, City and Environment Directorate, released 12 Nov 2026, closing 8 Dec 2026). Shares the 39215 project prefix with the already-tracked 39215-RFT-400 construction/landscaping RFT.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. The reference number, buying directorate (City and Environment) and release/closing dates were legible; the specific title and scope could not be resolved (detail page behind the egress block). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55291,12 +55319,13 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the Buying for Victoria current-tenders listing (T421508, Ports Victoria, heavy construction, closing 11 Dec 2026). First Victorian opportunity captured in recent runs.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Category (heavy construction) and closing date were legible; the full title and scope could not be resolved (detail page behind the egress block). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55351,12 +55380,13 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the Buying for Victoria current-tenders listing (T2026-0812, DEECA, closing 10 Dec 2026).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Title (general building and office cleaning and maintenance), buyer and closing date were legible; deeper scope could not be resolved (detail page behind the egress block). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55411,12 +55441,13 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the Buying for Victoria current-tenders listing (RFT00000031, Mallee CMA, environmental services, closing 3 Dec 2026).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Category (environmental services), buyer and closing date were legible; the full scope could not be resolved (detail page behind the egress block). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55473,12 +55504,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Tenders ACT open-tenders listing via WebSearch snapshot (released 30 Oct 2026, closing 8 Dec 2026 2:00 pm).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -55539,12 +55571,13 @@
       "detail_source": "NT QTOL tender detail page (tendersonline.nt.gov.au/Tender/Details/26559), via WebSearch snapshot",
       "reasoning": "Discovered this run on the buyer-originated NT QTOL portal via WebSearch; the tender detail-page snippet provided the scope/deliverables for the CT scanner.",
       "notes": "Scope/deliverables captured from the buyer-originated NT QTOL detail-page snippet; remaining fields (value, contract term, evaluation criteria, contacts) not visible in the snippet and the full detail page could not be opened due to the egress block.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -55600,12 +55633,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Buying for Victoria open-tenders listing via WebSearch (opened 23 Nov 2026, closing 24 Dec 2026 5:00 pm).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -55661,12 +55695,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Buying for Victoria open-tenders listing via WebSearch (closing 24 Dec 2026 3:00 pm).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -55722,12 +55757,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Buying for Victoria open-tenders listing via WebSearch (closing 23 Dec 2026 5:00 pm).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -55783,12 +55819,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Buying for Victoria open-tenders listing via WebSearch (Southern Rural Water, closing 18 Dec 2026 5:00 pm).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -55844,12 +55881,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Buying for Victoria open-tenders listing via WebSearch (Southern Rural Water, closing 18 Dec 2026 5:00 pm).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -55868,7 +55906,7 @@
       "category": "Building and property — heritage restoration",
       "category_codes": [],
       "procurement_type": "RFT",
-      "current_status": "open",
+      "current_status": "closing-soon",
       "description": "Scaffold works for Stage 1 of the heritage restoration of Maitland Courthouse in NSW.",
       "deliverables_summary": null,
       "key_deliverables": [],
@@ -55904,12 +55942,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (closing 4 Dec 2026 15:00). buy.nsw returned real current listings this run (prior runs returned only demo/template pages).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -55965,12 +56004,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (closing 8 Dec 2026 15:00).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. No tender reference number was legible in the snippet; dedup_key is title+closing-based. Buyer (likely WaterNSW) not confirmed in the snippet.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56025,12 +56065,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (NSW Resources, closing 7 Dec 2026 15:00).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. No tender reference number legible in the snippet.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56086,12 +56127,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (RFI, closing 8 Dec 2026 15:00).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. This is a Request for Information (market sounding), not a binding tender. No reference number legible in the snippet.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56147,12 +56189,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (closing 24 Dec 2026 15:00).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. No reference number legible in the snippet.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56207,12 +56250,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (NSW Public Works, RFT-2018830, closing 17 Dec 2026 15:00).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56266,12 +56310,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (NSW Public Works, RFT-2018572, closing 17 Dec 2026 15:00).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56326,12 +56371,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (BDA001501, Bradfield Development Authority, closing 2026-12-01T15:00:00+11:00).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56386,12 +56432,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (closing 7 Dec 2026).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Title/scope only partly legible in the snippet (Macquarie Street, Windsor); reference 26.0000139367.0770.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56447,12 +56494,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Tenders WA open-tender search via WebSearch (RWWA, closing 16 Dec 2026 4:00 PM). Tenders WA returned real current listings this run.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. No tender reference number legible in the snippet.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56508,12 +56556,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Tenders WA open-tender search via WebSearch (UWA EOI, closing 10 Dec 2026 2:00 PM).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. No tender reference number legible in the snippet.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56567,12 +56616,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Tenders WA open-tender search via WebSearch (PROMSA26221, closing 2 Dec 2026 2:00 PM).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Buying agency not fully legible in the snippet.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56627,12 +56677,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated SA Tenders and Contracts electronic-lodgement listing via WebSearch (EDU053378, Department for Education, closing 31 Dec 2026). First SA capture in several runs.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. The SA portal snapshot was flagged as roughly 381 days old, so the 'Open' status and 31 Dec 2026 closing date are UNVERIFIED and may be stale — confirm on the live SA portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56687,12 +56738,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run via the buyer-originated Bundaberg Regional Council notice (brcnow.bundaberg.qld.gov.au) and VendorPanel public tenders register (WebSearch). Documents and lodgement via VendorPanel; closing 8 Dec 2026 2:00 pm AEST.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56748,12 +56800,13 @@
       "detail_source": "",
       "reasoning": "Discovered this run via the VendorPanel public tenders register (WebSearch), buyer Moree Plains Shire Council, closing 14 Dec 2026 4:00 pm AEDT.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. The listing's posted-age metadata ('1926 days ago') conflicts with the Dec 2026 closing date, so treat the date as UNVERIFIED — confirm on the council's site / VendorPanel before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -56809,9 +56862,130 @@
       "detail_source": "",
       "reasoning": "Discovered this run on DFAT's development procurement pipeline page via WebSearch (DFAT-1064, REOI, closing 16 Dec 2026).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. The DFAT pipeline page snapshot was flagged as roughly 470 days old, which conflicts with a Dec 2026 closing date, so this entry is UNVERIFIED — confirm on the live AusTender/DFAT record before relying.",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "seen_count": 2,
+      "is_new_in_latest": false,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "ACT-Tenders:PIDC0014871-digital-canberra",
+      "source_name": "Tenders ACT",
+      "source_url": "https://www.tenders.act.gov.au/tenders/open",
+      "source_type": "gov-state",
+      "jurisdiction": "Australian Capital Territory",
+      "state": "ACT",
+      "tender_id": "PIDC0014871",
+      "tender_url": "https://www.tenders.act.gov.au/tenders/open",
+      "access": "public",
+      "title": "Digital Canberra (PIDC0014871) — ICT / telecommunications RFT",
+      "buyer": "ACT Government",
+      "buyer_url": "",
+      "category": "IT and telecommunications",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "ACT Government open request for tender in the IT and telecommunications category under the Digital Canberra program. Full scope not legible without portal access.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": "",
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": "",
+      "contract_end": "",
+      "publish_date": "2026-11-16",
+      "closing_date": "2026-12-11",
+      "closing_time": "2:00 PM AEDT",
+      "questions_due": "",
+      "briefing": "",
+      "submission_method": "Lodge via Tenders ACT portal",
+      "lodgement_url": "https://www.tenders.act.gov.au",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Australian Capital Territory",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "ICT",
+        "act",
+        "digital-canberra",
+        "rft"
+      ],
+      "first_seen": "2026-11-30",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of the Tenders ACT open-tenders listing (buyer-originated ACT Government procurement portal). Reference, category, released 16-Nov-2026 and closing 11-Dec-2026 2:00pm came from the portal listing snippet.",
+      "notes": "Headline-level only — persistent egress block prevented opening the detail page, so buyer directorate, scope, deliverables, value and contacts are unverified. Exact buying directorate within ACT Government not legible in the snippet.",
+      "last_seen": "2026-11-30",
+      "seen_dates": [
+        "2026-11-30"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "ACT-Tenders:SL20260630-suburban-land-agency",
+      "source_name": "Tenders ACT",
+      "source_url": "https://www.tenders.act.gov.au/tenders/open",
+      "source_type": "gov-state",
+      "jurisdiction": "Australian Capital Territory",
+      "state": "ACT",
+      "tender_id": "SL20260630",
+      "tender_url": "https://www.tenders.act.gov.au/tenders/open",
+      "access": "public",
+      "title": "Suburban Land Agency approach to market (SL20260630)",
+      "buyer": "Suburban Land Agency",
+      "buyer_url": "",
+      "category": "",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "closing-soon",
+      "description": "Open request for tender issued by the ACT Suburban Land Agency. Title/scope not legible in the portal listing snippet.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": "",
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": "",
+      "contract_end": "",
+      "publish_date": "2026-06-30",
+      "closing_date": "2026-12-01",
+      "closing_time": "2:00 PM AEDT",
+      "questions_due": "",
+      "briefing": "",
+      "submission_method": "Lodge via Tenders ACT portal",
+      "lodgement_url": "https://www.tenders.act.gov.au",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Australian Capital Territory",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "act",
+        "suburban-land-agency",
+        "rft",
+        "land-development"
+      ],
+      "first_seen": "2026-11-30",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of the Tenders ACT open-tenders listing. Buyer (Suburban Land Agency), reference, released 30-Jun-2026 and closing 1-Dec-2026 2:00pm came from the portal listing snippet.",
+      "notes": "Headline-level only; title and scope were not legible in the snippet so the title is descriptive (buyer + reference), not the published title. Egress block prevented opening the detail page. Closes 1-Dec-2026 (closing-soon).",
+      "last_seen": "2026-11-30",
+      "seen_dates": [
+        "2026-11-30"
       ],
       "seen_count": 1,
       "is_new_in_latest": true,
@@ -56993,7 +57167,7 @@
       "recommended_check_frequency": "daily",
       "notes": "",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-06-25",
         "2026-06-26",
@@ -57009,9 +57183,10 @@
         "2026-11-05",
         "2026-11-06",
         "2026-11-21",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 15,
+      "seen_count": 16,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57110,7 +57285,7 @@
       "notes": "No publicly-visible Australian corporate RFx captured this run; all open RFx login-gated.",
       "state": "",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-06-25",
         "2026-06-26",
@@ -57205,9 +57380,10 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 94,
+      "seen_count": 95,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57225,7 +57401,7 @@
       "recommended_check_frequency": "weekly",
       "notes": "RFQs arrive by email and expire in ~48h; no open publicly-visible RFx this run.",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-06-25",
         "2026-06-26",
@@ -57252,9 +57428,10 @@
         "2026-11-19",
         "2026-11-20",
         "2026-11-21",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 26,
+      "seen_count": 27,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57344,7 +57521,7 @@
       "notes": "Yielded multiple captured NSW tenders this run.",
       "state": "NSW",
       "first_seen": "2026-06-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-06-26",
         "2026-06-27",
@@ -57369,9 +57546,10 @@
         "2026-10-25",
         "2026-11-02",
         "2026-11-15",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 24,
+      "seen_count": 25,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57586,13 +57764,14 @@
       "recommended_check_frequency": "monthly",
       "notes": "No open publicly-visible RFx this run.",
       "first_seen": "2026-06-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-06-26",
         "2026-06-27",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 3,
+      "seen_count": 4,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57733,7 +57912,7 @@
       "notes": "RSS feed exists (PublicTendersRssV2.aspx) — a candidate for machine-readable ingestion if the host is ever allowed.",
       "state": "",
       "first_seen": "2026-06-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-06-26",
         "2026-06-27",
@@ -57788,9 +57967,10 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 54,
+      "seen_count": 55,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58112,7 +58292,7 @@
       "recommended_check_frequency": "daily",
       "notes": "",
       "first_seen": "2026-06-28",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-06-28",
         "2026-07-18",
@@ -58130,9 +58310,10 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 17,
+      "seen_count": 18,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60452,7 +60633,7 @@
       "notes": "CAPS office closed 25 Dec 2026 - 1 Jan 2027; last close 18 Dec, first close after break 13 Jan 2027.",
       "state": "NT",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-07-17",
         "2026-07-18",
@@ -60467,9 +60648,10 @@
         "2026-11-02",
         "2026-11-06",
         "2026-11-25",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 14,
+      "seen_count": 15,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60936,7 +61118,7 @@
       "recommended_check_frequency": "daily",
       "notes": "Direct HTTPS to tenders.gov.au blocked by session egress policy; read via WebSearch snapshots only.",
       "first_seen": "2026-07-26",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-07-26",
         "2026-08-15",
@@ -60961,9 +61143,10 @@
         "2026-11-21",
         "2026-11-23",
         "2026-11-24",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 24,
+      "seen_count": 25,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -62856,12 +63039,13 @@
       "recommended_check_frequency": "daily",
       "notes": "Better coverage this run than most prior runs.",
       "first_seen": "2026-08-21",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-08-21",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -69453,14 +69637,15 @@
       "recommended_check_frequency": "daily",
       "notes": "Only aggregator-level Qld listings legible this run; no QLD state opportunity captured directly.",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
         "2026-11-23",
         "2026-11-24",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -69635,12 +69820,13 @@
       "recommended_check_frequency": "daily",
       "notes": "WebSearch frequently hijacked by South African results; snapshots often stale.",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -69657,12 +69843,13 @@
       "recommended_check_frequency": "daily",
       "notes": "Portal snapshots stale (Oct/Nov closings already passed).",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -69679,12 +69866,13 @@
       "recommended_check_frequency": "weekly",
       "notes": "Opportunities login-gated; aggregator used only as a discovery signal.",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -69701,12 +69889,13 @@
       "recommended_check_frequency": "weekly",
       "notes": "Head-contractor work packages require a free supplier account to read.",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -69717,18 +69906,19 @@
       "platform": "Buying for Victoria",
       "access_method": "html",
       "feed_or_api_url": null,
-      "is_new_source": true,
+      "is_new_source": false,
       "confidence": "high",
       "how_discovered": "Surfaced this run via two current Buying for Victoria listings (Glenmaggie Dam scour assessment C1420-2026-001; Blue Rock Tower roof replacement C5304-2026). Victorian rural water corporation (GBE) running buyer-originated RFx.",
       "recommended_check_frequency": "weekly",
       "notes": "Not previously in the known-source set. Sibling-discovery pivot to other Victorian rural/urban water corporations.",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -69739,18 +69929,19 @@
       "platform": "Buying for Victoria",
       "access_method": "html",
       "feed_or_api_url": null,
-      "is_new_source": true,
+      "is_new_source": false,
       "confidence": "high",
       "how_discovered": "Surfaced this run via two current Buying for Victoria listings (emergency generators FRV RFT 2026-25; HVAC/mechanical maintenance 2026-03).",
       "recommended_check_frequency": "weekly",
       "notes": "Not previously in the known-source set. Victorian emergency-services buyer.",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -69761,18 +69952,19 @@
       "platform": "Buying for Victoria",
       "access_method": "html",
       "feed_or_api_url": null,
-      "is_new_source": true,
+      "is_new_source": false,
       "confidence": "high",
       "how_discovered": "Surfaced this run via a current Buying for Victoria listing (Electronic Record Management System, RFP2026-ERMS).",
       "recommended_check_frequency": "monthly",
       "notes": "Not previously in the known-source set. Victorian state-owned trustee company (GBE).",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
       ],
-      "seen_count": 1,
-      "is_new_in_latest": true,
+      "seen_count": 2,
+      "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
@@ -69783,15 +69975,38 @@
       "platform": "Tenders WA",
       "access_method": "html",
       "feed_or_api_url": null,
-      "is_new_source": true,
+      "is_new_source": false,
       "confidence": "high",
       "how_discovered": "Surfaced this run via a current Tenders WA open-tender listing (Kalgoorlie-Boulder track lighting upgrade).",
       "recommended_check_frequency": "monthly",
       "notes": "Not previously in the known-source set. WA racing-industry statutory GBE; publishes via Tenders WA.",
       "first_seen": "2026-11-29",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-11-30",
       "seen_dates": [
-        "2026-11-29"
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "seen_count": 2,
+      "is_new_in_latest": false,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "Western Power (WA) — supplier tenders & EOIs",
+      "source_url": "https://www.westernpower.com.au",
+      "source_type": "gov-business-enterprise",
+      "jurisdiction": "Western Australia",
+      "platform": "custom / Tenders WA",
+      "access_method": "html",
+      "feed_or_api_url": null,
+      "is_new_source": true,
+      "confidence": "medium",
+      "how_discovered": "A Western Power EOI document (WS5393526308 — ICT managed services, scope & instructions PDF hosted on westernpower.com.au/.../documents/tenders/) surfaced in a WebSearch for WA GBE opportunities, indicating Western Power publishes buyer-originated EOIs/RFx on its own site (and via Tenders WA).",
+      "recommended_check_frequency": "weekly",
+      "notes": "WA state-owned electricity network GBE. Individual opportunity WS5393526308 (ICT managed services & cybersecurity EOI) was seen but had no legible closing date in the snippet, so no tender was captured — portal recorded as a source signal only. Egress block prevents reading the detail page directly.",
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "seen_dates": [
+        "2026-11-30"
       ],
       "seen_count": 1,
       "is_new_in_latest": true,
