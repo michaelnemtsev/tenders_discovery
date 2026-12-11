@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "runs": [
     "2026-06-25",
     "2026-06-26",
@@ -170,32 +170,33 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
-  "run_count": 170,
+  "run_count": 171,
   "first_run": "2026-06-25",
-  "latest_run": "2026-12-11",
-  "latest_coverage_summary": "WebSearch-only discovery run under the same persistent network egress block as recent runs: a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, confirming all Tier 1/2/3 buyer portals, feeds, APIs and documents remain outside the session's allowed network domains. No buyer-originated detail page, feed or tender document could be opened, so every captured tender is headline-level and could not be verified against its source this run. Tier 1 was swept via WebSearch across all nine jurisdictions (Commonwealth AusTender, NSW buy.nsw, Buying for Victoria, QTenders/Supply Qld, Tenders WA, Tenders SA, Tenders Tasmania, NT QTOL, Tenders ACT); the index remains largely stale (predominantly mid-2026 snapshots, with several portal pages returning JavaScript-disabled placeholders). Tier 2 (VendorPanel councils, universities, and water/utility GBEs such as Sydney Water, Melbourne Water, SA Water, Transgrid, CSIRO, Australia Post, NBN Co, Snowy Hydro) and Tier 3 (SAP Business Network Discovery/Ariba, EstimateOne construction packages, and carried BHP/Rio Tinto/Fortescue/Woodside/Coles/Woolworths/Qantas) were queried; Tier 3 again returned no publicly-visible open RFx (all registration/login-gated) and Tier 2 returned only landing/registration pages or already-closed notices. Of the 77 opportunities carried from 2026-12-10, 8 had closing dates of 2026-12-10 and were dropped as expired; the remaining 69 (future close dates or ongoing/no-close panels) were re-emitted with refreshed status (closing-soon for items closing on/before 2026-12-18). No genuinely new, buyer-verifiable opportunity was found this run: the specific ACT (PIJC0014558, PICE0014979, PIHD0007322, PIMA0014133) and NT QTOL (OSM013-26, T26-1380, T26-1383, RFT0861) January-2027 items that resurfaced in search were all already captured in prior runs and are carried forward. Source discovery surfaced no genuinely new buyer-originated source this run (the AusTender Supplier Portal is a new sub-feature of a known source, and Tenders WA 5.0 is a rebrand of a known portal, not a new source).",
+  "latest_run": "2026-12-12",
+  "latest_coverage_summary": "WebSearch-only discovery run under the same persistent network egress block affecting recent runs: a fresh WebFetch probe to https://www.tenders.gov.au/atm again returned getaddrinfo ENOTFOUND, confirming all Tier 1/2/3 buyer-originated portals, feeds, APIs and tender documents remain outside the session’s allowed network domains. No buyer detail page, feed or document could be opened, so every captured tender is headline-level and could not be re-verified against its source this run. Tier 1 was swept via WebSearch across all nine jurisdictions (Commonwealth AusTender, NSW buy.nsw, Buying for Victoria, QTenders/Supply Qld, Tenders WA, Tenders SA, Tenders Tasmania, NT QTOL, Tenders ACT); the index remains largely stale (mid-2026 snapshots; buy.nsw, Tenders VIC and Tenders ACT pages return JavaScript-disabled placeholders). Tier 2 (VendorPanel councils, universities, and water/utility GBEs) and Tier 3 (SAP Business Network Discovery/Ariba, BHP/Rio Tinto/Fortescue/Woodside/Coles/Woolworths/Qantas, EstimateOne) were queried; Tier 3 again returned no publicly-visible open RFx (all registration/login-gated) and Tier 2 returned only landing/registration pages or aggregator-only listings. Of the 69 opportunities carried from 2026-12-11, 5 had closing dates of 2026-12-11 and were dropped as expired; the remaining 64 (future close dates or ongoing/no-close panels) were re-emitted with refreshed status (closing-soon for items closing on/before 2026-12-19). No genuinely new, buyer-verifiable opportunity was found this run: the ACT (PIJC0014558, PICE0014979, PIHD0007322, PIMA0014133) and NT QTOL January-2027 items that resurfaced in search were all already captured in prior runs; new signals (NSW RFS State Training Academy cleaning RFT-2018833 closing 18/01/2027; East Gippsland Water sewer pump replacement closing 11/01/2027; NT QTOL Darwin/Alice Springs water-meter supply closing 13/01/2027) appeared only via paid aggregators and could not be confirmed on a buyer source, so were not recorded as tenders. Source discovery surfaced no genuinely new buyer-originated source this run.",
   "latest_run_metadata": {
-    "run_date": "2026-12-11",
-    "coverage_summary": "WebSearch-only discovery run under the same persistent network egress block as recent runs: a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, confirming all Tier 1/2/3 buyer portals, feeds, APIs and documents remain outside the session's allowed network domains. No buyer-originated detail page, feed or tender document could be opened, so every captured tender is headline-level and could not be verified against its source this run. Tier 1 was swept via WebSearch across all nine jurisdictions (Commonwealth AusTender, NSW buy.nsw, Buying for Victoria, QTenders/Supply Qld, Tenders WA, Tenders SA, Tenders Tasmania, NT QTOL, Tenders ACT); the index remains largely stale (predominantly mid-2026 snapshots, with several portal pages returning JavaScript-disabled placeholders). Tier 2 (VendorPanel councils, universities, and water/utility GBEs such as Sydney Water, Melbourne Water, SA Water, Transgrid, CSIRO, Australia Post, NBN Co, Snowy Hydro) and Tier 3 (SAP Business Network Discovery/Ariba, EstimateOne construction packages, and carried BHP/Rio Tinto/Fortescue/Woodside/Coles/Woolworths/Qantas) were queried; Tier 3 again returned no publicly-visible open RFx (all registration/login-gated) and Tier 2 returned only landing/registration pages or already-closed notices. Of the 77 opportunities carried from 2026-12-10, 8 had closing dates of 2026-12-10 and were dropped as expired; the remaining 69 (future close dates or ongoing/no-close panels) were re-emitted with refreshed status (closing-soon for items closing on/before 2026-12-18). No genuinely new, buyer-verifiable opportunity was found this run: the specific ACT (PIJC0014558, PICE0014979, PIHD0007322, PIMA0014133) and NT QTOL (OSM013-26, T26-1380, T26-1383, RFT0861) January-2027 items that resurfaced in search were all already captured in prior runs and are carried forward. Source discovery surfaced no genuinely new buyer-originated source this run (the AusTender Supplier Portal is a new sub-feature of a known source, and Tenders WA 5.0 is a rebrand of a known portal, not a new source).",
+    "run_date": "2026-12-12",
+    "coverage_summary": "WebSearch-only discovery run under the same persistent network egress block affecting recent runs: a fresh WebFetch probe to https://www.tenders.gov.au/atm again returned getaddrinfo ENOTFOUND, confirming all Tier 1/2/3 buyer-originated portals, feeds, APIs and tender documents remain outside the session’s allowed network domains. No buyer detail page, feed or document could be opened, so every captured tender is headline-level and could not be re-verified against its source this run. Tier 1 was swept via WebSearch across all nine jurisdictions (Commonwealth AusTender, NSW buy.nsw, Buying for Victoria, QTenders/Supply Qld, Tenders WA, Tenders SA, Tenders Tasmania, NT QTOL, Tenders ACT); the index remains largely stale (mid-2026 snapshots; buy.nsw, Tenders VIC and Tenders ACT pages return JavaScript-disabled placeholders). Tier 2 (VendorPanel councils, universities, and water/utility GBEs) and Tier 3 (SAP Business Network Discovery/Ariba, BHP/Rio Tinto/Fortescue/Woodside/Coles/Woolworths/Qantas, EstimateOne) were queried; Tier 3 again returned no publicly-visible open RFx (all registration/login-gated) and Tier 2 returned only landing/registration pages or aggregator-only listings. Of the 69 opportunities carried from 2026-12-11, 5 had closing dates of 2026-12-11 and were dropped as expired; the remaining 64 (future close dates or ongoing/no-close panels) were re-emitted with refreshed status (closing-soon for items closing on/before 2026-12-19). No genuinely new, buyer-verifiable opportunity was found this run: the ACT (PIJC0014558, PICE0014979, PIHD0007322, PIMA0014133) and NT QTOL January-2027 items that resurfaced in search were all already captured in prior runs; new signals (NSW RFS State Training Academy cleaning RFT-2018833 closing 18/01/2027; East Gippsland Water sewer pump replacement closing 11/01/2027; NT QTOL Darwin/Alice Springs water-meter supply closing 13/01/2027) appeared only via paid aggregators and could not be confirmed on a buyer source, so were not recorded as tenders. Source discovery surfaced no genuinely new buyer-originated source this run.",
     "sources_checked": 19,
-    "tenders_found": 69,
+    "tenders_found": 64,
     "new_sources_found": 0,
-    "entries_pending_detail": 69,
+    "entries_pending_detail": 64,
     "gaps": [
-      "Persistent network egress block: WebFetch to www.tenders.gov.au and all other buyer portals returns getaddrinfo ENOTFOUND. No Tier 1/2/3 buyer-originated detail page, feed, API or tender document could be opened this run. These hosts must be allowed in the session's network settings for any detail/verification pass.",
-      "Because portals were unreachable, all 69 carried-forward tenders are headline-level only and were NOT re-verified against their source this run; closing dates, IDs and statuses reflect prior-run WebSearch snapshots and need live portal confirmation.",
-      "WebSearch index is stale (predominantly mid-2026 snapshots; several Tier 1 portal pages — buy.nsw, Tenders VIC, Tenders ACT — returned JavaScript-disabled placeholders). Only NT QTOL and Tenders ACT yielded specific Dec-2026/Jan-2027 references, all matching opportunities already carried from prior runs.",
-      "Possible NT QTOL tender-ID conflict: a WebSearch snapshot referenced 'Willowra Road gravel re-sheeting' under tender ID T26-1403 closing 25/01/2027, but the carried entry under NT-QTOL:T26-1403 is a Tennant Creek Hospital CT scanner closing 2026-12-16. The conflict could not be resolved without live QTOL access, so no new entry was created for Willowra Road (would be unverifiable); flagged here for confirmation on a networked run.",
-      "Aggregator-only signals NOT captured as confirmed tenders (buyer-source rule): several Queensland Jan-2027 opportunities surfaced only via qld2032.com (e.g. a Queensland Health supply item ~18 Jan, Stadiums Queensland first-aid ~25 Jan, TMR traffic-signals/bridge ~28 Jan). These need confirmation on QTenders/VendorPanel before they can be recorded as opportunities.",
+      "Persistent network egress block: WebFetch to https://www.tenders.gov.au/atm and all other buyer portals returns getaddrinfo ENOTFOUND. No Tier 1/2/3 buyer-originated detail page, feed, API or tender document could be opened this run. These hosts must be allowed in the session’s network settings for any detail/verification pass. This has now persisted across multiple consecutive daily runs.",
+      "Because portals were unreachable, all 64 carried-forward tenders are headline-level only and were NOT re-verified against their source this run; closing dates, IDs and statuses reflect prior-run WebSearch snapshots and need live portal confirmation.",
+      "WebSearch index is stale (predominantly mid-2026 snapshots; buy.nsw, Tenders VIC and Tenders ACT returned JavaScript-disabled placeholders). Only NT QTOL and Tenders ACT yielded specific Dec-2026/Jan-2027 references, all matching opportunities already carried from prior runs.",
+      "Aggregator-only signals NOT captured as confirmed tenders (buyer-source rule): NSW RFS State Training Academy Dubbo cleaning/housekeeping (RFT-2018833, publish 24/11/2026, close 18/01/2027, run via NSW RFS Coupa portal); East Gippsland Water sewer pump station replacement (publish 09/12/2026, close 11/01/2027); NT QTOL water-meter supply for Darwin/Alice Springs (first close 13/01/2027); Bayside Council (NSW) CRM solution (close 15/01/2027); NSW Public Works Lightning Ridge water supply upgrade (RFT-2019057, close 27/01/2027). Each surfaced only via australiantenders.com / australiatenders.com / biddetail aggregators; could not be confirmed on the buyer’s own source due to the network block, so none were recorded as opportunities.",
+      "DFAT development-procurement notices surfaced (Timor-Leste labour mobility EOI close 16/12/2026; Southeast Asia Maritime Support Unit close 28/01/2027) via dfat.gov.au / AusConnect but could not be opened to verify detail; deferred to a networked run.",
       "Tier 3 corporate RFx (SAP Business Network Discovery / Ariba, BHP, Rio Tinto, Fortescue, Woodside, Coles, Woolworths, Qantas, BAE Systems, Defence GSC/ICN) are registration- or login-gated; portals are recorded in discovered_sources but no individual opportunity could be read without an authenticated session. No publicly-visible corporate RFx was found this run.",
       "Invitation-only consultancy/panel RFPs (e.g. to Accenture/KPMG/Deloitte) remain out of scope — never published, cannot be discovered.",
-      "Tier 2 (GBEs/utilities such as Sydney Water, Melbourne Water, SA Water, Transgrid, Australia Post, NBN Co, Snowy Hydro; universities; health districts) returned only landing/registration pages or already-closed notices without a confirmable public close date this run, and were deferred to a future networked run."
+      "Tier 2 (GBEs/utilities such as Sydney Water, Melbourne Water, SA Water, Transgrid, Australia Post, NBN Co, Snowy Hydro; universities; health districts) returned only landing/registration pages or aggregator listings without a confirmable public close date this run, and were deferred to a future networked run."
     ],
     "recommended_seed_additions": [
-      "Tenders WA 5.0 — rebranded WA Government tender portal (base URL unchanged: https://www.tenders.wa.gov.au); confirm new UI/feed endpoints on a run with network access before relying on any machine-readable access.",
-      "AusTender Supplier Portal — new Department of Finance supplier-registration feature within AusTender (phased rollout to all ABN-holding suppliers from July 2026); a sub-feature of the known AusTender source, worth tracking for any new feed/API surface."
+      "Tenders WA 5.0 — rebranded WA Government tender portal (base URL unchanged: https://www.tenders.wa.gov.au); confirm new UI/feed endpoints on a run with network access.",
+      "AusTender Supplier Portal — Department of Finance supplier-registration feature within AusTender (phased rollout to all ABN-holding suppliers from 1 July 2026); a sub-feature of the known AusTender source, worth tracking for any new feed/API surface."
     ]
   },
   "months": [
@@ -53544,7 +53545,7 @@
       "detail_source": "",
       "reasoning": "Carried forward; re-confirmed this run via the WA Government media statement announcing the EOI. Buyer corrected to Fremantle Ports (operator of Kwinana Bulk Terminal), not Pilbara Ports.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Closing date 2026-12-23 was recorded in a prior run and was NOT reconfirmed this run (no closing date visible in the media statement); treat as unconfirmed. The facility is operated by Fremantle Ports. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-23",
         "2026-11-24",
@@ -53564,9 +53565,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 19,
+      "seen_count": 20,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -53690,7 +53692,7 @@
       "detail_source": "",
       "reasoning": "Carried forward; re-confirmed this run directly in the NT QTOL current-tender listing with closing 16/12/2026 2:00 PM ACST.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-27: re-confirmed still open in the buyer-originated WebSearch snapshot this run (closing date unchanged). | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-25",
         "2026-11-26",
@@ -53708,9 +53710,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 17,
+      "seen_count": 18,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -53986,7 +53989,7 @@
       "detail_source": "",
       "reasoning": "Carried forward from last run; has an official AusTender ATM record (could not be opened this run due to the egress block).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. An aggregator (australiantenders.com.au, ID 630837) indicated an estimated value of ~A$80M and a closing date around 17 Dec 2026; these are UNVERIFIED and deliberately not placed in the value/closing_date fields. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-25",
         "2026-11-26",
@@ -54004,9 +54007,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 17,
+      "seen_count": 18,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54084,7 +54088,7 @@
       ],
       "seen_count": 16,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "QTOL:T26-1246-magnt-switchboard",
@@ -54353,7 +54357,7 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (CIDC020-26, Territory Generation). Corrects a prior run that mislabelled CIDC020-26 as the NT fire-detection tender.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-27: re-confirmed still open in the buyer-originated WebSearch snapshot this run (closing date unchanged). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
@@ -54370,9 +54374,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 16,
+      "seen_count": 17,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54431,7 +54436,7 @@
       "detail_source": "",
       "reasoning": "New this run — WA Government announcement (3 Nov 2026) for an FPC RFP for plantation establishment services; directs respondents to Tenders WA.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Deliverables summary is taken from the public WA Government announcement text, not the Tenders WA detail document (which could not be opened). Closing date not published in the announcement. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
@@ -54448,9 +54453,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 16,
+      "seen_count": 17,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54652,7 +54658,7 @@
       "detail_source": "",
       "reasoning": "New this run — appeared on the Brisbane City Council current-tenders page (RFx Doc115483155).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Full tender documents require registration on the council supplier portal. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
@@ -54669,9 +54675,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 16,
+      "seen_count": 17,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54750,7 +54757,7 @@
       ],
       "seen_count": 16,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "AusTender:CSIRORFT2026031-acdp-part-life-refit",
@@ -54805,7 +54812,7 @@
       "detail_source": "",
       "reasoning": "New this run — identified from a CSIRO Public Interest Certificate (dated 14 Oct 2026) naming AusTender ID CSIRORFT2026031 as an open RFT.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Closing date is set in the tender documents (not in the public interest certificate) and could not be retrieved; left null. | 2026-11-27: carried forward and re-observed as still listed/open; not individually re-verified against the live portal this run (egress block persists). | 2026-11-28: carried forward; closing date still in the future so treated as open, but NOT individually re-verified against the live portal this run (egress block persists). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-26",
         "2026-11-27",
@@ -54822,9 +54829,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 16,
+      "seen_count": 17,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -54903,7 +54911,7 @@
       ],
       "seen_count": 15,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:T26-1326-victoria-highway-consultancy",
@@ -54957,7 +54965,7 @@
       "detail_source": "",
       "reasoning": "New this run — QTOL WebSearch snapshot (incl. the QTOL Christmas/New Year closing-dates page) identifies T26-1326 as a Victoria Highway consultancy closing 13 January 2027. Related Victoria Highway pavement-design packages (123-130km, 136-146km) appeared only via aggregator australiantenders.com.au and were NOT captured.",
       "notes": "Headline-level only: the session network policy again blocked all direct HTTPS to buyer tender hosts (WebFetch to www.tenders.gov.au returned DNS ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. Closing date (13 Jan 2027) comes from the QTOL holiday-schedule snapshot; the tender's own scope, deliverables and exact closing time could not be opened and remain unverified. tender_url points to a QTOL detail path surfaced in search and should be confirmed on the live portal. | 2026-11-28: carried forward and re-observed as still open in this run's buyer-originated WebSearch snapshot (closing date unchanged). | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-27",
         "2026-11-28",
@@ -54973,9 +54981,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 15,
+      "seen_count": 16,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55102,7 +55111,7 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (NTG25-0223, Dept of Health, closing 18/12/2026). | 2026-11-29: re-observed as still open in NT QTOL / NT Health snapshot (dental consumables panel, 60-month term, All of NT, closing 18/12/2026 2:00 PM ACST).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-28",
         "2026-11-29",
@@ -55117,9 +55126,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 14,
+      "seen_count": 15,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55175,7 +55185,7 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (OSM013-26, Territory Generation, closing 13/01/2027 after the QTOL Christmas/New-Year break).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-28",
         "2026-11-29",
@@ -55190,9 +55200,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 14,
+      "seen_count": 15,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55248,7 +55259,7 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (T26-1376, closing 13/01/2027 after the QTOL Christmas/New-Year break).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host again returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-11-29: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent hard egress block (WebFetch to buyer hosts again returned getaddrinfo ENOTFOUND), so not individually re-verified against the live portal unless stated in reasoning. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-28",
         "2026-11-29",
@@ -55263,9 +55274,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 14,
+      "seen_count": 15,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55618,7 +55630,7 @@
       ],
       "seen_count": 14,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVic:T2026-0812-deeca-building-cleaning-maintenance",
@@ -55883,7 +55895,7 @@
       "detail_source": "NT QTOL tender detail page (tendersonline.nt.gov.au/Tender/Details/26559), via WebSearch snapshot",
       "reasoning": "Discovered this run on the buyer-originated NT QTOL portal via WebSearch; the tender detail-page snippet provided the scope/deliverables for the CT scanner.",
       "notes": "Scope/deliverables captured from the buyer-originated NT QTOL detail-page snippet; remaining fields (value, contract term, evaluation criteria, contacts) not visible in the snippet and the full detail page could not be opened due to the egress block. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -55897,9 +55909,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -55956,7 +55969,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Buying for Victoria open-tenders listing via WebSearch (opened 23 Nov 2026, closing 24 Dec 2026 5:00 pm).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -55970,9 +55983,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -56029,7 +56043,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Buying for Victoria open-tenders listing via WebSearch (closing 24 Dec 2026 3:00 pm).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -56043,9 +56057,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -56102,7 +56117,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Buying for Victoria open-tenders listing via WebSearch (closing 23 Dec 2026 5:00 pm).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -56116,9 +56131,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -56175,7 +56191,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Buying for Victoria open-tenders listing via WebSearch (Southern Rural Water, closing 18 Dec 2026 5:00 pm).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -56189,9 +56205,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -56248,7 +56265,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Buying for Victoria open-tenders listing via WebSearch (Southern Rural Water, closing 18 Dec 2026 5:00 pm).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -56262,9 +56279,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -56594,7 +56612,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (closing 24 Dec 2026 15:00).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. No reference number legible in the snippet. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -56608,9 +56626,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -56666,7 +56685,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (NSW Public Works, RFT-2018830, closing 17 Dec 2026 15:00).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -56680,9 +56699,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -56737,7 +56757,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated buy.nsw opportunities listing via WebSearch (NSW Public Works, RFT-2018572, closing 17 Dec 2026 15:00).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -56751,9 +56771,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -56940,7 +56961,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated Tenders WA open-tender search via WebSearch (RWWA, closing 16 Dec 2026 4:00 PM). Tenders WA returned real current listings this run.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. No tender reference number legible in the snippet. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -56954,9 +56975,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57146,7 +57168,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run on the buyer-originated SA Tenders and Contracts electronic-lodgement listing via WebSearch (EDU053378, Department for Education, closing 31 Dec 2026). First SA capture in several runs.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. The SA portal snapshot was flagged as roughly 381 days old, so the 'Open' status and 31 Dec 2026 closing date are UNVERIFIED and may be stale — confirm on the live SA portal before relying. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -57160,9 +57182,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57288,7 +57311,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run via the VendorPanel public tenders register (WebSearch), buyer Moree Plains Shire Council, closing 14 Dec 2026 4:00 pm AEDT.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. The listing's posted-age metadata ('1926 days ago') conflicts with the Dec 2026 closing date, so treat the date as UNVERIFIED — confirm on the council's site / VendorPanel before relying. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -57302,9 +57325,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57361,7 +57385,7 @@
       "detail_source": "",
       "reasoning": "Discovered this run on DFAT's development procurement pipeline page via WebSearch (DFAT-1064, REOI, closing 16 Dec 2026).",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch DNS resolution denied again this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null unless shown in a buyer-originated search snippet. Captured from WebSearch snapshots of the buyer-originated portal; verify on the live portal before relying. The DFAT pipeline page snapshot was flagged as roughly 470 days old, which conflicts with a Dec 2026 closing date, so this entry is UNVERIFIED — confirm on the live AusTender/DFAT record before relying. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-29",
         "2026-11-30",
@@ -57375,9 +57399,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 13,
+      "seen_count": 14,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57450,7 +57475,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "ACT-Tenders:SL20260630-suburban-land-agency",
@@ -57767,7 +57792,7 @@
       "detail_source": "",
       "reasoning": "Discovered via WebSearch of Brisbane City Council's own current-tenders page (buyer-originated). Headline-level only: the Council eTender detail page and documents were not reachable from this session (persistent network egress block), so deliverables, value, evaluation criteria and submission mechanics could not be extracted.",
       "notes": "Headline-level. RFx number Doc124837430; procurement type RFP in the Civil Engineering Services category. Closing date 23-Dec-2026 12 noon and contact (Tim Earner) taken from the Council current-tenders listing snippet, where the text was interleaved with an adjacent Gardner Road tender — verify closing date/time on the Council eTender portal before relying on it. | 2026-12-04: carried forward (still open); WebSearch-only run under the same persistent network egress block — buyer detail pages, feeds and documents remain unreachable (WebFetch to tenders.gov.au again returned getaddrinfo ENOTFOUND). Not individually re-verified on the live portal this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-03",
         "2026-12-04",
@@ -57777,9 +57802,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 9,
+      "seen_count": 10,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57835,7 +57861,7 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (NTG25-0230, NT Department of Health, industrial laundry products and equipment, closing 14/12/2026 2:00 PM ACST). Buyer-originated NT Government portal.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from a WebSearch snapshot of the buyer-originated NT QTOL current-tender listing; verify on the live portal before relying. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-04",
         "2026-12-05",
@@ -57844,9 +57870,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 8,
+      "seen_count": 9,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57902,7 +57929,7 @@
       "detail_source": "",
       "reasoning": "New this run — surfaced in the NT QTOL current-tender listing (NTG26-0259, NT Department of Tourism and Hospitality, 12-month casual workforce for TENT events in Darwin, closing 16/12/2026 2:00 PM ACST). Buyer-originated NT Government portal.",
       "notes": "Headline-level only: the session network policy blocks all direct HTTPS to buyer tender hosts (WebFetch to a tender host returned getaddrinfo ENOTFOUND this run), so the tender's own detail page and documents could not be opened. Deliverables, requirements, evaluation criteria, contacts and most commercial fields are null. Captured from a WebSearch snapshot of the buyer-originated NT QTOL current-tender listing; verify on the live portal before relying. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-04",
         "2026-12-05",
@@ -57911,9 +57938,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 8,
+      "seen_count": 9,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -57969,7 +57997,7 @@
       "detail_source": "",
       "reasoning": "Discovered via WebSearch of the NT QTOL current-tender listing (buyer-originated portal). New this run; not present in prior daily snapshots.",
       "notes": "Captured at headline level from a WebSearch result snapshot of the portal's current-tender listing. The buyer portal host could not be opened directly (session egress policy blocks the domain), so the detail page and documents were not read; deliverables, requirements, value and contacts are unconfirmed and left null/blank pending an authenticated/allowed-network run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-05",
         "2026-12-06",
@@ -57977,9 +58005,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 7,
+      "seen_count": 8,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58036,7 +58065,7 @@
       "detail_source": "",
       "reasoning": "Discovered via WebSearch of the NT QTOL listing (buyer-originated portal); flagged in the NT Christmas/New-Year closing schedule as a January 2027 close. New this run.",
       "notes": "Captured at headline level from a WebSearch result snapshot of the portal's current-tender listing. The buyer portal host could not be opened directly (session egress policy blocks the domain), so the detail page and documents were not read; deliverables, requirements, value and contacts are unconfirmed and left null/blank pending an authenticated/allowed-network run. Buyer attribution (Power and Water Corporation) inferred from the Energy Client Portal subject and not confirmed on the detail page; treat as provisional. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-05",
         "2026-12-06",
@@ -58044,9 +58073,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 7,
+      "seen_count": 8,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58231,16 +58261,17 @@
       "detail_source": "",
       "reasoning": "Surfaced in the NT Government QTOL current-tender listing indexed via WebSearch this run; buyer-originated source is NT QTOL.",
       "notes": "Headline-level only. The QTOL detail page could not be opened (session network egress block to tendersonline.nt.gov.au), so scope, deliverables, value, documents and contact are unverified. Closing date 21/01/2027 per indexed QTOL snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 6,
+      "seen_count": 7,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58296,16 +58327,17 @@
       "detail_source": "",
       "reasoning": "Appeared in the NT QTOL current-tender listing indexed via WebSearch this run (flagged pending confirmation in the previous run, now captured with a confirmed closing date).",
       "notes": "Headline-level only. QTOL detail page unreachable (egress block). The specific procuring agency was not confirmed from the indexed snapshot; scope, value, documents and contact unverified. Closing date 13/01/2027 per indexed QTOL snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 6,
+      "seen_count": 7,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58362,16 +58394,17 @@
       "detail_source": "",
       "reasoning": "Surfaced in the NT QTOL current-tender listing indexed via WebSearch this run; RFT-series reference is consistent with Power and Water Corporation energy procurements on QTOL.",
       "notes": "Headline-level only. QTOL detail page unreachable (egress block), so scope, value, documents and contact are unverified. Buyer attributed to Power and Water Corporation on the RFT-series reference and 'power station' subject; to be confirmed at the QTOL detail page. Closing date 09/02/2027 per indexed QTOL snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 6,
+      "seen_count": 7,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58428,16 +58461,17 @@
       "detail_source": "",
       "reasoning": "Discovered via a Build Australia news item (3 Dec 2026) used only as a discovery signal; pivoted to the buyer-originated source (Tenders Tasmania) which the article states now hosts the tender documentation.",
       "notes": "Headline-level only. The Tenders Tasmania notice could not be opened (session network egress block to tenders.tas.gov.au), so the closing date, scope, eligibility detail and documents are unverified. Existence and 'documentation now available' status confirmed by the news signal; closing date not published in the available sources. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 6,
+      "seen_count": 7,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58493,15 +58527,16 @@
       "detail_source": "",
       "reasoning": "Surfaced in the NT Government QTOL current-tender listing indexed via WebSearch this run; buyer-originated source is NT QTOL.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 14/12/2026 2:00 PM ACST per indexed QTOL snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58558,15 +58593,16 @@
       "detail_source": "DFAT Development Procurement Pipeline (dfat.gov.au/about-us/business-opportunities/development-procurement-pipeline)",
       "reasoning": "Found on the DFAT Development Procurement Pipeline via WebSearch; the pipeline states DFAT-1097 was released on AusTender and closes 28/01/2027. Buyer-originated source is AusTender / DFAT.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Publish date not stated on the pipeline page; closing 28/01/2027 per pipeline. AusTender ATM row not directly reachable this run. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58622,15 +58658,16 @@
       "detail_source": "",
       "reasoning": "Surfaced via WebSearch as a buy.nsw-listed Destination NSW opportunity; buyer-originated source is buy.nsw.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 14/12/2026 15:00 per indexed buy.nsw snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58747,15 +58784,16 @@
       "detail_source": "",
       "reasoning": "Surfaced via WebSearch as a buy.nsw-listed Transport for NSW opportunity; buyer-originated source is buy.nsw.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 23/12/2026 15:00 per indexed buy.nsw snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58811,15 +58849,16 @@
       "detail_source": "",
       "reasoning": "Surfaced via WebSearch on the Inner West Council current-tenders page; documents hosted on VendorPanel (buyer-originated platform).",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 17/12/2026 2:00 PM AEDT per council page. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58875,15 +58914,16 @@
       "detail_source": "",
       "reasoning": "Surfaced via WebSearch on the Inner West Council current-tenders page; documents hosted on VendorPanel (buyer-originated platform).",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 17/12/2026 3:00 PM AEDT per council page. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -58939,15 +58979,16 @@
       "detail_source": "",
       "reasoning": "Surfaced via WebSearch on the Inner West Council current-tenders page; documents hosted on VendorPanel (buyer-originated platform).",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 16/12/2026 5:00 PM AEDT per council page. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59004,15 +59045,16 @@
       "detail_source": "",
       "reasoning": "Surfaced on the Buying for Victoria open-tenders listing via WebSearch; buyer-originated source is Buying for Victoria.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Opened 24/11/2026, closing 29/01/2027 17:00 per listing snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59068,15 +59110,16 @@
       "detail_source": "",
       "reasoning": "Surfaced on the Buying for Victoria open-tenders listing via WebSearch; buyer-originated source is Buying for Victoria.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 14/01/2027 per listing snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59133,15 +59176,16 @@
       "detail_source": "",
       "reasoning": "Surfaced on the Buying for Victoria open-tenders listing via WebSearch; buyer-originated source is Buying for Victoria.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 14/01/2027 per listing snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59197,15 +59241,16 @@
       "detail_source": "",
       "reasoning": "Surfaced on the Buying for Victoria open-tenders listing via WebSearch; buyer-originated source is Buying for Victoria.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 23/12/2026 per listing snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59261,15 +59306,16 @@
       "detail_source": "",
       "reasoning": "Surfaced on the Buying for Victoria open-tenders listing via WebSearch; buyer-originated source is Buying for Victoria.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 23/12/2026 per listing snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59326,15 +59372,16 @@
       "detail_source": "",
       "reasoning": "Surfaced on the Tenders WA current-tender listing via WebSearch; buyer-originated source is Tenders WA.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 18/12/2026 per listing snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59453,15 +59500,16 @@
       "detail_source": "",
       "reasoning": "Surfaced on the Tenders WA current-tender listing via WebSearch; buyer-originated source is Tenders WA.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 31/12/2026 per listing snapshot. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59516,15 +59564,16 @@
       "detail_source": "",
       "reasoning": "Surfaced on the Tenders WA current-tender listing via WebSearch; buyer-originated source is Tenders WA.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 18/12/2026 per listing snapshot; tender ID not captured in snippet. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59580,15 +59629,16 @@
       "detail_source": "",
       "reasoning": "Discovery signal via Tenderhub aggregator pointing to a PTA opportunity; recorded against the buyer-originated source Tenders WA, not the aggregator.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Surfaced via Tenderhub aggregator signal and not verified on Tenders WA (network-blocked). Closing 17/12/2026 per aggregator snippet; treat date as unverified. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59644,15 +59694,16 @@
       "detail_source": "",
       "reasoning": "Discovery signal via Tenderhub aggregator pointing to an SA Health panel RFT; recorded against the buyer-originated source SA Tenders and Contracts, not the aggregator.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Surfaced via Tenderhub aggregator signal and not verified on tenders.sa.gov.au (rendered empty / network-blocked). Closing 15/12/2026 per aggregator snippet; treat as unverified. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59708,15 +59759,16 @@
       "detail_source": "",
       "reasoning": "Discovery signal via Tenderhub aggregator pointing to a SALHN RFP; recorded against the buyer-originated source SA Tenders and Contracts, not the aggregator.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Surfaced via Tenderhub aggregator signal and not verified on tenders.sa.gov.au (network-blocked). Closing 18/12/2026 per aggregator snippet; treat as unverified. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59772,15 +59824,16 @@
       "detail_source": "",
       "reasoning": "Discovery signal via Tenderlink aggregator pointing to a Stadiums Tasmania RFT; recorded against the buyer-originated source Tenders Tasmania, not the aggregator.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Surfaced via Tenderlink aggregator signal and not verified on Tenders Tasmania (network-blocked). Closing 16/12/2026 2:00 PM per aggregator snippet; treat as unverified. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59836,15 +59889,16 @@
       "detail_source": "",
       "reasoning": "Discovery signal via Australian Tenders aggregator pointing to a Tasmanian Government RFT; recorded against the buyer-originated source Tenders Tasmania, not the aggregator.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Surfaced via aggregator signal and not verified on Tenders Tasmania (network-blocked). Closing 31/12/2026 per aggregator snippet; buyer attribution and date unverified. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59900,15 +59954,16 @@
       "detail_source": "",
       "reasoning": "Surfaced via WebSearch on the VendorPanel public-tenders feed (VP536019); VendorPanel is the buyer-originated platform for Loddon Shire Council.",
       "notes": "Headline-level only. The buyer's detail page could not be opened (persistent session network egress block to Australian tender hosts), so scope, deliverables, value, documents and contact are unverified. Closing 16/12/2026 per VendorPanel feed snippet. Re-confirmed as carried-forward on 2026-12-08; headline-level only - buyer portals unreachable (network egress blocked), so not re-verified against the source this run. | 2026-12-09: carried forward; closing date still in the future so treated as open. WebSearch-only run under the same persistent network egress block (a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable). Not individually re-verified against the live portal this run; headline-level only. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 5,
+      "seen_count": 6,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -59964,13 +60019,14 @@
       "detail_source": "",
       "reasoning": "Surfaced this run via WebSearch snapshot of the Tenders ACT open-tenders listing (www.tenders.act.gov.au). Buyer-originated ACT Government portal. Captured as a newly-seen opportunity because its reference and December-2026 release date are not in the carried-forward set.",
       "notes": "Headline-level only and UNVERIFIED: the session network egress block (WebFetch to buyer hosts returns getaddrinfo ENOTFOUND) prevented opening the tender's own detail page or documents, so deliverables, requirements, evaluation criteria, value and contacts are null. Reference, release date (~3 Dec 2026) and closing date (4 Feb 2027 2:00 PM) were read from a WebSearch snapshot of the ACT portal and could not be reconfirmed on the live portal this run; verify before relying. The search index returned some conflicting ACT references, so treat the ID/date pairing as provisional. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 3,
+      "seen_count": 4,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60026,13 +60082,14 @@
       "detail_source": "",
       "reasoning": "Surfaced this run via WebSearch snapshot of the Tenders ACT open-tenders listing (www.tenders.act.gov.au), issued by Digital Canberra (ACT Government ICT buyer). Captured as newly-seen because its reference and December-2026 release date are not in the carried-forward set.",
       "notes": "Headline-level only and UNVERIFIED: the session network egress block (WebFetch to buyer hosts returns getaddrinfo ENOTFOUND) prevented opening the tender's own detail page or documents, so deliverables, requirements, evaluation criteria, value and contacts are null. Reference, release date (~1 Dec 2026) and closing date (28 Jan 2027 2:00 PM) were read from a WebSearch snapshot of the ACT portal and could not be reconfirmed on the live portal this run; verify before relying. | 2026-12-10: carried forward, still open; WebSearch-only run under the same persistent network egress block (fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND), so the buyer portal was unreachable and this entry was not re-verified against its source — headline-level only. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 3,
+      "seen_count": 4,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60091,12 +60148,13 @@
       "detail_source": "",
       "reasoning": "Surfaced in a cached WebSearch snapshot of the buyer-originated Tenders ACT open-tenders listing this run; buyer-originated source is Tenders ACT.",
       "notes": "Genuinely newly seen this run (2026-12-10). Headline-level only and NOT verified against the live portal: the session's persistent network egress block prevented opening the buyer-originated detail page (getaddrinfo ENOTFOUND on all Tier 1/2/3 hosts this run), so scope, deliverables, value, documents, contacts and the exact dates are unverified. Dates/IDs are taken from a cached WebSearch snapshot of the buyer's own listing and must be confirmed on the portal. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60151,12 +60209,13 @@
       "detail_source": "",
       "reasoning": "Surfaced in a cached WebSearch snapshot of the buyer-originated Tenders ACT open-tenders listing this run.",
       "notes": "Genuinely newly seen this run (2026-12-10). Title/scope not shown in the snapshot (only directorate, release and closing dates). Headline-level only and NOT verified against the live portal: the session's persistent network egress block prevented opening the buyer-originated detail page (getaddrinfo ENOTFOUND on all Tier 1/2/3 hosts this run), so scope, deliverables, value, documents, contacts and the exact dates are unverified. Dates/IDs are taken from a cached WebSearch snapshot of the buyer's own listing and must be confirmed on the portal. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60211,12 +60270,13 @@
       "detail_source": "",
       "reasoning": "Surfaced in a cached WebSearch snapshot of the buyer-originated Tenders ACT open-tenders listing this run.",
       "notes": "Genuinely newly seen this run (2026-12-10). CAUTION: the 19/01/2027 closing date appeared in the same listing block as other ACT tenders and is not unambiguously tied to this tender ID in the snapshot — confirm on the portal. Headline-level only and NOT verified against the live portal: the session's persistent network egress block prevented opening the buyer-originated detail page (getaddrinfo ENOTFOUND on all Tier 1/2/3 hosts this run), so scope, deliverables, value, documents, contacts and the exact dates are unverified. Dates/IDs are taken from a cached WebSearch snapshot of the buyer's own listing and must be confirmed on the portal. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60273,12 +60333,13 @@
       "detail_source": "",
       "reasoning": "Surfaced in a cached WebSearch snapshot of the buyer-originated NT QTOL current-tender listing this run.",
       "notes": "Genuinely newly seen this run (2026-12-10). Headline-level only and NOT verified against the live portal: the session's persistent network egress block prevented opening the buyer-originated detail page (getaddrinfo ENOTFOUND on all Tier 1/2/3 hosts this run), so scope, deliverables, value, documents, contacts and the exact dates are unverified. Dates/IDs are taken from a cached WebSearch snapshot of the buyer's own listing and must be confirmed on the portal. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60334,12 +60395,13 @@
       "detail_source": "",
       "reasoning": "Surfaced in a cached WebSearch snapshot of the buyer-originated Sorell Council tenders page this run; Sorell Council is a genuinely new source for this routine.",
       "notes": "Genuinely newly seen this run (2026-12-10). Headline-level only and NOT verified against the live portal: the session's persistent network egress block prevented opening the buyer-originated detail page (getaddrinfo ENOTFOUND on all Tier 1/2/3 hosts this run), so scope, deliverables, value, documents, contacts and the exact dates are unverified. Dates/IDs are taken from a cached WebSearch snapshot of the buyer's own listing and must be confirmed on the portal. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60396,12 +60458,13 @@
       "detail_source": "",
       "reasoning": "Surfaced in a cached WebSearch snapshot of the buyer-originated Sorell Council tenders page this run.",
       "notes": "Genuinely newly seen this run (2026-12-10). Headline-level only and NOT verified against the live portal: the session's persistent network egress block prevented opening the buyer-originated detail page (getaddrinfo ENOTFOUND on all Tier 1/2/3 hosts this run), so scope, deliverables, value, documents, contacts and the exact dates are unverified. Dates/IDs are taken from a cached WebSearch snapshot of the buyer's own listing and must be confirmed on the portal. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60457,12 +60520,13 @@
       "detail_source": "",
       "reasoning": "Listed as an OPEN RFT on the buyer-originated University of Notre Dame Australia supplier page, surfaced via WebSearch this run.",
       "notes": "Genuinely newly seen this run (2026-12-10). No publish or closing date was visible in the snapshot, so recency could not be confirmed. Headline-level only and NOT verified against the live portal: the session's persistent network egress block prevented opening the buyer-originated detail page (getaddrinfo ENOTFOUND on all Tier 1/2/3 hosts this run), so scope, deliverables, value, documents, contacts and the exact dates are unverified. Dates/IDs are taken from a cached WebSearch snapshot of the buyer's own listing and must be confirmed on the portal. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60517,12 +60581,13 @@
       "detail_source": "",
       "reasoning": "Listed as an OPEN RFT on the buyer-originated University of Notre Dame Australia supplier page, surfaced via WebSearch this run.",
       "notes": "Genuinely newly seen this run (2026-12-10). No publish or closing date was visible in the snapshot, so recency could not be confirmed. Headline-level only and NOT verified against the live portal: the session's persistent network egress block prevented opening the buyer-originated detail page (getaddrinfo ENOTFOUND on all Tier 1/2/3 hosts this run), so scope, deliverables, value, documents, contacts and the exact dates are unverified. Dates/IDs are taken from a cached WebSearch snapshot of the buyer's own listing and must be confirmed on the portal. | 2026-12-11: carried forward (closing date still in the future or an ongoing/no-close panel, so treated as still available); WebSearch-only run under the same persistent network egress block — a fresh WebFetch probe to www.tenders.gov.au again returned getaddrinfo ENOTFOUND, so all Tier 1/2/3 buyer portals, feeds and documents remain unreachable. This entry was NOT individually re-verified against its live source this run and remains headline-level only.",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     }
@@ -60564,7 +60629,7 @@
       "recommended_check_frequency": "daily",
       "notes": "Since 1 Jan 2026 all NSW open tenders (any value) must be published on the buy.nsw Tenders module. Portal unreachable this run.",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-06-25",
         "2026-08-15",
@@ -60575,9 +60640,10 @@
         "2026-09-22",
         "2026-11-24",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 10,
+      "seen_count": 11,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -60595,7 +60661,7 @@
       "recommended_check_frequency": "daily",
       "notes": "Publishes on NSW eTendering, own site and Supply Nation; an open-market sewer-repair EOI is listed but with no visible closing date. Deferred (unverifiable).",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-06-25",
         "2026-06-28",
@@ -60610,9 +60676,10 @@
         "2026-11-20",
         "2026-11-21",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 14,
+      "seen_count": 15,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -61491,7 +61558,7 @@
       "notes": "Primary platform for many councils (Logan, Scenic Rim, Maranoa, Brisbane). Individual listings require a free VendorPanel profile; platform unreachable this run.",
       "state": "",
       "first_seen": "2026-06-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-06-26",
         "2026-06-27",
@@ -61558,9 +61625,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 66,
+      "seen_count": 67,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -61883,7 +61951,7 @@
       "recommended_check_frequency": "daily",
       "notes": "The only Tier-1 portal yielding specific, recent (Dec-2026) references this run; three new ACT RFTs captured from a cached snapshot.",
       "first_seen": "2026-06-28",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-06-28",
         "2026-07-18",
@@ -61912,9 +61980,10 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 28,
+      "seen_count": 29,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -62431,14 +62500,15 @@
       "recommended_check_frequency": "daily",
       "notes": "Known source; Victorian public-health services lodge via this portal. Requires sign-in.",
       "first_seen": "2026-06-30",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-06-30",
         "2026-11-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -64240,7 +64310,7 @@
       "notes": "NT holiday schedule: last release/close Fri 18 Dec 2026; first release/close Wed 13 Jan 2027. Several Jan-2027 closings visible via cached snapshot.",
       "state": "NT",
       "first_seen": "2026-07-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-07-17",
         "2026-07-18",
@@ -64266,9 +64336,10 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 25,
+      "seen_count": 26,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -64735,7 +64806,7 @@
       "recommended_check_frequency": "daily",
       "notes": "A new AusTender Supplier Portal tranche is reportedly rolling out (business self-profiles, AU/NZ/SME flags). Portal unreachable this run.",
       "first_seen": "2026-07-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-07-26",
         "2026-08-15",
@@ -64772,9 +64843,10 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 36,
+      "seen_count": 37,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -66222,14 +66294,15 @@
       "recommended_check_frequency": "daily",
       "notes": "WebSearch returned South African (not South Australian) results; no SA opportunities confirmable this run. Portal unreachable.",
       "first_seen": "2026-08-15",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-08-15",
         "2026-09-22",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -66931,16 +67004,17 @@
       "recommended_check_frequency": "daily",
       "notes": "No publicly-visible Australian open RFx this run; all buyer events are registration/login-gated. Recorded so the source set stays complete.",
       "first_seen": "2026-08-25",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-08-25",
         "2026-09-22",
         "2026-09-26",
         "2026-11-23",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 6,
+      "seen_count": 7,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -68016,7 +68090,7 @@
       "recommended_check_frequency": "daily",
       "notes": "Only regional bulletins (Pilbara/Kimberley) and the homepage indexed; no confirmable Jan-2027 closing. Portal unreachable this run. | 2026-12-11: Tenders WA 5.0 (rebranded platform, 'brand-new look') confirmed via a WA Government announcement this run; base URL unchanged (www.tenders.wa.gov.au). Still unreachable by WebFetch (egress block), so re-verify the new UI/endpoints on a run with network access.",
       "first_seen": "2026-09-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-09-03",
         "2026-09-21",
@@ -68024,9 +68098,10 @@
         "2026-10-17",
         "2026-11-23",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 7,
+      "seen_count": 8,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -68538,16 +68613,17 @@
       "recommended_check_frequency": "daily",
       "notes": "Search index returned only mid-2026 snapshots; portal unreachable this run.",
       "first_seen": "2026-09-12",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-09-12",
         "2026-09-21",
         "2026-09-22",
         "2026-11-24",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 6,
+      "seen_count": 7,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -68878,14 +68954,15 @@
       "recommended_check_frequency": "daily",
       "notes": "Business Tasmania weekly update aggregates AusGov/TasGov/ICN. Portal unreachable this run.",
       "first_seen": "2026-09-22",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-09-22",
         "2026-10-27",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -69878,7 +69955,7 @@
       "recommended_check_frequency": "daily",
       "notes": "Known source; head-contractor work packages (e.g. John Holland, BAE Systems Australia). Requires registration.",
       "first_seen": "2026-10-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-10-07",
         "2026-12-04",
@@ -69887,9 +69964,10 @@
         "2026-12-07",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 8,
+      "seen_count": 9,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -72618,7 +72696,7 @@
       "recommended_check_frequency": "daily",
       "notes": "Known source. Currently lists two OPEN RFTs (Managed SOC Services; Insurance Brokerage Services) publicly on its supplier page — both captured headline-level this run.",
       "first_seen": "2026-11-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-11-11",
         "2026-11-19",
@@ -72626,9 +72704,10 @@
         "2026-11-21",
         "2026-11-28",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 7,
+      "seen_count": 8,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -73844,14 +73923,15 @@
       "recommended_check_frequency": "daily",
       "notes": "QTenders transitioning to VendorPanel; suppliers may need a VendorPanel profile. Several Jan-2027 QLD closings appeared only via aggregator qld2032.com and were NOT captured as tenders (buyer-source rule).",
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-07",
         "2026-12-08",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 4,
+      "seen_count": 5,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -74001,12 +74081,13 @@
       "recommended_check_frequency": "weekly",
       "notes": "Buyer-originated local-government source not previously in the routine's known-source set. Submissions lodged in person/by mail at the Sorell Council Office (Cole Street). Page not opened directly this run (network egress block).",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -74024,12 +74105,13 @@
       "recommended_check_frequency": "daily",
       "notes": "Known source. Current listings (MRC 27024–27026) are land sale/lease/shed-space disposals rather than supplier-procurement RFx, so not captured as tenders this run.",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -74047,12 +74129,13 @@
       "recommended_check_frequency": "daily",
       "notes": "Known source. 1,430+ businesses on the Approved Supplier List; opportunities via Global Access Program and AusTender. No public RFx this run.",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -74070,12 +74153,13 @@
       "recommended_check_frequency": "daily",
       "notes": "Channel linking Australian SMEs into Primes' global supply chains (aic.gsc@defence.gov.au). Not an open-RFx board.",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "seen_dates": [
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
       "active_in_latest": true
     }
