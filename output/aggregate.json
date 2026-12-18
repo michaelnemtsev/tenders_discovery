@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "runs": [
     "2026-06-25",
     "2026-06-26",
@@ -177,32 +177,38 @@
     "2026-12-15",
     "2026-12-16",
     "2026-12-17",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-19"
   ],
-  "run_count": 177,
+  "run_count": 178,
   "first_run": "2026-06-25",
-  "latest_run": "2026-12-18",
-  "latest_coverage_summary": "WebSearch-only discovery run under a persistent network egress block (5th consecutive day): fresh WebFetch probes to https://www.tenders.gov.au/atm, www.vendorpanel.com.au and www.finance.gov.au all returned getaddrinfo ENOTFOUND, so no buyer-originated portal, RSS/Atom feed, REST API or tender document could be opened or verified against its live source. Every tender this run is therefore headline-level and unverified. Tier 1 was swept via WebSearch across all nine jurisdictions (AusTender, NSW eTendering/buy.nsw, Buying for Victoria, QTenders/VendorPanel, Tenders WA, Tenders SA, Tenders Tasmania, NT QTOL, ACT Tenders); results remained largely stale and tenders.vic.gov.au again returned JavaScript-disabled placeholder pages. Of the 74 tenders carried from 2026-12-17, seven had closing dates on or before 2026-12-17 and were dropped as closed (QTOL CIDC020-26 Channel Island synchronous condenser; buy.nsw RFT-2018830 Gingham watercourse culvert and RFT-2018572 Yarrol/Munwonga crossings; VendorPanel Inner West RFT-52 lift replacement and RFT-63 external legal panel; Tenders WA PTA Albany regional town bus service; QTenders VP535630). The remaining 67 open/ongoing items were re-emitted with status refreshed relative to the run date. Three genuinely new headline-level opportunities were added this run: a Department of Defence RFI on AusTender for the AIR 6002 Future Lead-In Fighter / Lead-In Fighter System (LIFS) program (reported published ~10 Dec 2026, closing 11 Feb 2027), corroborated by multiple independent defence-industry outlets (Breaking Defense, Defence Connect) but not verifiable against the AusTender notice itself; and two Queensland council tenders captured from the councils' own current-tenders pages via WebSearch — Richmond Shire Council 2627_03 'Cambridge Crossing' (closing 29 Jan 2027) and Noosa Council CN26284 fire & electrical protection services (closing 6 Jan 2027). Tier 3 corporate (SAP Business Network Discovery/Ariba, BHP, Rio Tinto, Woodside, Coles/Woolworths/Qantas/Telstra, EstimateOne) was queried and again returned no publicly-visible open RFx — all registration- or login-gated — so those portals remain in discovered_sources and no corporate opportunity was fabricated.",
+  "latest_run": "2026-12-19",
+  "latest_coverage_summary": "Source-discovery pass completed via web search; opportunity capture was not possible this run. The session's network policy blocked all outbound page fetches (WebFetch returned ENOTFOUND for every external host tested, including tenders.gov.au, tenders.wa.gov.au, tenders.sa.gov.au, tenders.tas.gov.au, data.gov.au, vendorpanel.com.au, australiantenders.com.au and even en.wikipedia.org), so no tender detail page or buyer portal could be opened. The only live channel was web search, whose index was substantially stale (most 'current' listings returned had already closed in early-mid 2026) and whose only forward-dated (Jan 2027) listings came from paid aggregators (qld2032.com, australiantenders.com.au) that the task forbids relying on as a source of truth. No buyer-originated, currently-open opportunity could be independently verified, so none were recorded (fabrication avoided per fidelity rules). Tier 1 (AusTender + all state/territory portals), Tier 2 (GBEs, water corps, universities, ports) and Tier 3 (NBN, Western Power/Powerlink/Transgrid, Ramsay/Healthscope, EstimateOne, SAP Ariba) were all swept at the search level, and 5 genuinely new buyer-originated sources were identified.",
   "latest_run_metadata": {
-    "run_date": "2026-12-18",
-    "coverage_summary": "WebSearch-only discovery run under a persistent network egress block (5th consecutive day): fresh WebFetch probes to https://www.tenders.gov.au/atm, www.vendorpanel.com.au and www.finance.gov.au all returned getaddrinfo ENOTFOUND, so no buyer-originated portal, RSS/Atom feed, REST API or tender document could be opened or verified against its live source. Every tender this run is therefore headline-level and unverified. Tier 1 was swept via WebSearch across all nine jurisdictions (AusTender, NSW eTendering/buy.nsw, Buying for Victoria, QTenders/VendorPanel, Tenders WA, Tenders SA, Tenders Tasmania, NT QTOL, ACT Tenders); results remained largely stale and tenders.vic.gov.au again returned JavaScript-disabled placeholder pages. Of the 74 tenders carried from 2026-12-17, seven had closing dates on or before 2026-12-17 and were dropped as closed (QTOL CIDC020-26 Channel Island synchronous condenser; buy.nsw RFT-2018830 Gingham watercourse culvert and RFT-2018572 Yarrol/Munwonga crossings; VendorPanel Inner West RFT-52 lift replacement and RFT-63 external legal panel; Tenders WA PTA Albany regional town bus service; QTenders VP535630). The remaining 67 open/ongoing items were re-emitted with status refreshed relative to the run date. Three genuinely new headline-level opportunities were added this run: a Department of Defence RFI on AusTender for the AIR 6002 Future Lead-In Fighter / Lead-In Fighter System (LIFS) program (reported published ~10 Dec 2026, closing 11 Feb 2027), corroborated by multiple independent defence-industry outlets (Breaking Defense, Defence Connect) but not verifiable against the AusTender notice itself; and two Queensland council tenders captured from the councils' own current-tenders pages via WebSearch — Richmond Shire Council 2627_03 'Cambridge Crossing' (closing 29 Jan 2027) and Noosa Council CN26284 fire & electrical protection services (closing 6 Jan 2027). Tier 3 corporate (SAP Business Network Discovery/Ariba, BHP, Rio Tinto, Woodside, Coles/Woolworths/Qantas/Telstra, EstimateOne) was queried and again returned no publicly-visible open RFx — all registration- or login-gated — so those portals remain in discovered_sources and no corporate opportunity was fabricated.",
-    "sources_checked": 24,
-    "tenders_found": 70,
-    "new_sources_found": 1,
-    "entries_pending_detail": 69,
+    "run_date": "2026-12-19",
+    "coverage_summary": "Source-discovery pass completed via web search; opportunity capture was not possible this run. The session's network policy blocked all outbound page fetches (WebFetch returned ENOTFOUND for every external host tested, including tenders.gov.au, tenders.wa.gov.au, tenders.sa.gov.au, tenders.tas.gov.au, data.gov.au, vendorpanel.com.au, australiantenders.com.au and even en.wikipedia.org), so no tender detail page or buyer portal could be opened. The only live channel was web search, whose index was substantially stale (most 'current' listings returned had already closed in early-mid 2026) and whose only forward-dated (Jan 2027) listings came from paid aggregators (qld2032.com, australiantenders.com.au) that the task forbids relying on as a source of truth. No buyer-originated, currently-open opportunity could be independently verified, so none were recorded (fabrication avoided per fidelity rules). Tier 1 (AusTender + all state/territory portals), Tier 2 (GBEs, water corps, universities, ports) and Tier 3 (NBN, Western Power/Powerlink/Transgrid, Ramsay/Healthscope, EstimateOne, SAP Ariba) were all swept at the search level, and 5 genuinely new buyer-originated sources were identified.",
+    "sources_checked": 32,
+    "tenders_found": 0,
+    "new_sources_found": 5,
+    "entries_pending_detail": 0,
     "gaps": [
-      "Network egress block persists for the 5th consecutive run: WebFetch to https://www.tenders.gov.au/atm, www.vendorpanel.com.au and www.finance.gov.au all returned getaddrinfo ENOTFOUND, confirming a DNS allowlist that blocks all external buyer hosts (even gov.au). No buyer portal, RSS/API feed, or tender document could be opened; ALL tenders are headline-level and unverified against the live source. The Tier 1 portal hosts (tenders.gov.au, tenders.nsw.gov.au, tenders.vic.gov.au, qtenders/supply.qld.gov.au, tenders.wa.gov.au, tenders.sa.gov.au, tenders.tas.gov.au, tendersonline.nt.gov.au, tenders.act.gov.au) plus vendorpanel.com.au, icn.org.au and the Tier 3 e-sourcing hosts must be allowed in the session network settings for detail/deliverables extraction and verification to resume.",
-      "The three new entries this run are press/portal-snippet corroborated but NOT verified against the live notice: the Defence AIR 6002/LIFS RFI (via Breaking Defense and Defence Connect; the 'RFT-2026-0154' id seen in search could not be tied to it, so tender_id is blank) and the two QLD council tenders (Richmond 2627_03, Noosa CN26284) captured from the councils' own pages via WebSearch. Re-verify and extract deliverables once egress is restored.",
-      "tenders.vic.gov.au again returned JavaScript-disabled placeholder pages to WebSearch, so Victorian open-tender lists could only be read from stale cached snippets.",
-      "Tier 3 corporate opportunities (SAP Business Network Discovery/Ariba, BHP, Rio Tinto, Woodside, Coles, Woolworths, Qantas, Telstra, EstimateOne/ICN) are registration- or login-gated; no authenticated session is available, so individual corporate RFx could not be read and none were fabricated.",
-      "WebSearch surfaced several forward-looking pipeline items that were NOT captured as tenders (no open notice / no confirmed closing date): Gordon TAFE RFT 202610 'Hyngine Services' (Dec-26, scope TBD), Austin Health linac replacement (Q1 2027), Alfred Health ExacTrac X-Ray replacement (Q4 2026), Cairns Regional Council forward RFT schedule (Jan–Mar 2027). Revisit when they go to market.",
-      "Source discovery: a signal about 'Consolidated Tenders / Procure (ProcureConnect)' operating the VIC/SA/ACT procurement platforms (IT Brief) was checked but consolidatedtenders.com is already in the known-source set, so it was not added as new."
+      "CRITICAL: WebFetch (outbound HTTPS page retrieval) was blocked for ALL external domains this run — every host returned DNS ENOTFOUND, indicating the session's network policy does not currently allow outbound fetches. This prevented opening any tender detail page, buyer portal, RSS feed or API. The portal hosts need to be added to the session's allowed network domains for live opportunity capture to resume.",
+      "AusTender (tenders.gov.au) — unreachable via WebFetch; current Approaches to Market could not be retrieved.",
+      "NSW eTendering / buy.nsw (tenders.nsw.gov.au) — unreachable via WebFetch.",
+      "Buying for Victoria (tenders.vic.gov.au) — unreachable via WebFetch; the search index only returned cached listings already closed (Oct 2026).",
+      "QTenders / supply.qld.gov.au (qtenders.epw.qld.gov.au) — unreachable via WebFetch; only an aggregator (qld2032.com) surfaced Jan 2027 dates, which were not relied upon.",
+      "Tenders WA (tenders.wa.gov.au), Tenders SA (tenders.sa.gov.au), Tenders Tasmania (tenders.tas.gov.au), QTOL NT (tendersonline.nt.gov.au), ACT Tenders (tenders.act.gov.au) — all unreachable via WebFetch.",
+      "VendorPanel public tenders (vendorpanel.com.au) — unreachable via WebFetch; council-level opportunities could not be enumerated.",
+      "Tier 3 corporate portals (SAP Ariba Discovery, Coupa, Western Power/Transgrid iBuy Ariba, BHP/Rio/Fortescue, Woolworths/Coles) — existence and access model confirmed via search, but no individual opportunity could be read (login-gated and WebFetch-blocked). Recorded as portal-registration sources only, not as tenders.",
+      "Web-search index staleness: a large share of results described opportunities that had already closed in Feb-Jun 2026, so recency filtering could not be performed reliably.",
+      "Invitation-only corporate RFx (management-consultancy RFPs etc.) remain out of scope and were not fabricated."
     ],
     "recommended_seed_additions": [
-      "Allow the session network egress to the Tier 1 portal hosts and vendorpanel.com.au / icn.org.au so live verification and deliverables extraction can resume — this is the single highest-value fix and has blocked detail capture for five consecutive runs.",
-      "Department of Defence AIR 6002 Future Lead-In Fighter / Lead-In Fighter System (LIFS) RFI on AusTender — a major defence capability procurement (Hawk 127 replacement) closing 11 Feb 2027; worth monitoring for the subsequent RFT/EOI stage.",
-      "Richmond Shire Council (QLD) tenders page added as a new buyer-originated local-government source this run; keep in the known-source rotation.",
-      "NT Power and Water Corporation and most NT agencies: first 2027 release/close dates fall ~13 Jan 2027 (offices closed 25 Dec 2026 – 1 Jan 2027) — expect a quiet window then a batch of new NT listings mid-January."
+      "Kane Constructions — Tenders (https://www.kane.com.au/tenders) — Tier-1 builder subcontractor work packages",
+      "Diamantina Shire Council — Tenders (https://www.diamantina.qld.gov.au/Council/Tenders) — remote QLD local government",
+      "Regional Development Australia Tropical North — Tenders Open (https://www.rdatropicalnorth.org.au/funding/tenders-open/) — regional public-sector body",
+      "Queensland Digital Projects Dashboard — Tenders (https://www.qld.gov.au/digitalprojectsdashboard/tenders) — QLD whole-of-government ICT project procurement",
+      "Autodesk BuildingConnected — construction tender/bid network used by Australian head contractors"
     ]
   },
   "months": [
@@ -53582,7 +53588,7 @@
       ],
       "seen_count": 26,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "AusTender:DFAT-1113",
@@ -54034,7 +54040,7 @@
       ],
       "seen_count": 24,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "QTOL:RFT0763-powerwater-eoc-bcms",
@@ -54491,7 +54497,7 @@
       ],
       "seen_count": 23,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "ACT-Tenders:PICH0008972-chs-medical-equipment",
@@ -54719,7 +54725,7 @@
       ],
       "seen_count": 23,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "Brisbane-CC:Doc118000917-prebble-street-bikeway",
@@ -54879,7 +54885,7 @@
       ],
       "seen_count": 23,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "ACT-Tenders:39215-RFT-400-city-environment-construction",
@@ -55037,7 +55043,7 @@
       ],
       "seen_count": 22,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:T26-1280-laundry-decking-darwin-defence-precinct",
@@ -55188,7 +55194,7 @@
       ],
       "seen_count": 21,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:OSM013-26-owen-springs-cooling-system",
@@ -55268,7 +55274,7 @@
       ],
       "seen_count": 21,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:T26-1376-aircon-plant-rm-darwin",
@@ -55348,7 +55354,7 @@
       ],
       "seen_count": 21,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "ACT-Tenders:38576-DOC-001",
@@ -56067,7 +56073,7 @@
       ],
       "seen_count": 20,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVic:FRV-RFT-2026-25-emergency-generators",
@@ -56147,7 +56153,7 @@
       ],
       "seen_count": 20,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVic:FRV-2026-03-hvac-maintenance",
@@ -56227,7 +56233,7 @@
       ],
       "seen_count": 20,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVic:C1420-2026-001-srw-glenmaggie-dam-scour",
@@ -56307,7 +56313,7 @@
       ],
       "seen_count": 20,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVic:C5304-2026-srw-blue-rock-tower-roof",
@@ -56387,7 +56393,7 @@
       ],
       "seen_count": 20,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "buy.nsw:SR01606-maitland-courthouse-scaffold",
@@ -56740,7 +56746,7 @@
       ],
       "seen_count": 20,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "buy.nsw:RFT-2018830-gingham-watercourse-culvert",
@@ -57316,7 +57322,7 @@
       ],
       "seen_count": 20,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "VendorPanel:Bundaberg-TEN3098-road-rehabilitation-2026-27",
@@ -57948,7 +57954,7 @@
       ],
       "seen_count": 16,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:NTG25-0230-industrial-laundry-supply",
@@ -58235,7 +58241,7 @@
       ],
       "seen_count": 14,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "Tenders ACT:PICE0014931",
@@ -58436,7 +58442,7 @@
       ],
       "seen_count": 13,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:T26-1380",
@@ -58508,7 +58514,7 @@
       ],
       "seen_count": 13,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:RFT0861",
@@ -58581,7 +58587,7 @@
       ],
       "seen_count": 13,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "Tenders-Tas:homes-tasmania-class1-builders-panel",
@@ -58654,7 +58660,7 @@
       ],
       "seen_count": 13,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:T26-1382",
@@ -58793,7 +58799,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "buy.nsw:destination-nsw-vivid-water-safety-services",
@@ -58992,7 +58998,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "VendorPanel:InnerWest-RFT-52-lift-replacement",
@@ -59273,7 +59279,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVic:CFA-2025-0153-toorloo-fire-station",
@@ -59344,7 +59350,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVic:POH-BAU-CNT-195-cpj-fender-replacement",
@@ -59416,7 +59422,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVic:ARV-26-12-PSP-Elec-electrical-panel",
@@ -59487,7 +59493,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVic:ARV-26-12-PSP-Plumb-plumbing-panel",
@@ -59558,7 +59564,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "TendersWA:PathWest-PWST202311677-molecular-micro-panel",
@@ -59630,7 +59636,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "TendersWA:GoldCorp-GC2600283-groundwater-monitoring",
@@ -59764,7 +59770,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "TendersWA:StateLibraryWA-library-materials-supply",
@@ -59834,7 +59840,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "TendersWA:PTA-albany-regional-town-bus-service",
@@ -60043,7 +60049,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "Tenders-Tas:StadiumsTas-utas-stadium-loose-furniture",
@@ -60183,7 +60189,7 @@
       ],
       "seen_count": 12,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "VendorPanel:LoddonShire-C716-sunnyside-ct-boort-drainage",
@@ -60321,7 +60327,7 @@
       ],
       "seen_count": 10,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "ACT-Tenders:PIHD0007322-digital-canberra",
@@ -60390,7 +60396,7 @@
       ],
       "seen_count": 10,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "ACT-Tenders:PIMA0014133-RFT-001",
@@ -60461,7 +60467,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "ACT-Tenders:PICE0014979",
@@ -60528,7 +60534,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "ACT-Tenders:PIJC0014558",
@@ -60595,7 +60601,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:T26-1004",
@@ -60664,7 +60670,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "Sorell-Council:C-27-T-001-community-precinct",
@@ -60732,7 +60738,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "Sorell-Council:C-27-LI-002-dodges-ferry-lighting",
@@ -60801,7 +60807,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NotreDame:rft-managed-soc-services",
@@ -60869,7 +60875,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NotreDame:rft-insurance-brokerage-services",
@@ -60936,7 +60942,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "ScenicRim:VP531868-wilson-plains-road-floodway",
@@ -61248,7 +61254,7 @@
       ],
       "seen_count": 5,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVictoria:FOL26-10664-vwa-healthcare-services",
@@ -61313,7 +61319,7 @@
       ],
       "seen_count": 5,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVictoria:RFT-007-26-27-djcs",
@@ -61377,7 +61383,7 @@
       ],
       "seen_count": 5,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "BuyingForVictoria:ARV-26-12-MBAR-Light-public-artwork-eoi",
@@ -61442,7 +61448,7 @@
       ],
       "seen_count": 5,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "SDRC:26-105-floodway-repairs-drfa",
@@ -61507,7 +61513,7 @@
       ],
       "seen_count": 5,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "SDRC:26-189-warwick-wtp-old-clarifier-refurbishment",
@@ -61571,7 +61577,7 @@
       ],
       "seen_count": 5,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "QTenders:VP535865-qcc-hostile-vehicle-mitigation",
@@ -61634,7 +61640,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "QTenders:VP494544-qhealth-nutrition-vitamin-products",
@@ -61697,7 +61703,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "QTenders:VP535535-stadiums-qld-venue-management-system",
@@ -61760,7 +61766,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "QTenders:VP535339-stadiums-qld-event-first-aid",
@@ -61823,7 +61829,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "QTenders:VP535680-urban-utilities-streambank-restoration-eoi",
@@ -61887,7 +61893,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "QTenders:VP535572-qld-parliament-surfers-paradise-electorate-office-fitout",
@@ -61950,7 +61956,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "QTenders:VP535281-qbuild-mount-isa-carport-dc",
@@ -62013,7 +62019,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "QTenders:VP534802-tmr-cn27431-back-creek-tanduringie-bridge-upgrades",
@@ -62077,7 +62083,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:T26-1370-alice-springs-ccc-desludging",
@@ -62140,7 +62146,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:T26-1351-arapunya-road",
@@ -62203,7 +62209,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:T26-1438-victoria-highway-pavement-strengthening",
@@ -62266,7 +62272,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:T26-1341-acacia-hills-bushfires-roof-shade",
@@ -62329,7 +62335,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "QTenders:VP535630:dlgwv",
@@ -62515,7 +62521,7 @@
       ],
       "seen_count": 3,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NSW-eTendering:RFT-2018833:rfs-training-academy-cleaning",
@@ -62580,7 +62586,7 @@
       ],
       "seen_count": 3,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NT-QTOL:NTG26-0130:housing-design-panel",
@@ -62646,7 +62652,7 @@
       ],
       "seen_count": 3,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "NSW-eTendering:lightning-ridge-water-supply-upgrade:2027-01-27",
@@ -62707,7 +62713,7 @@
       ],
       "seen_count": 3,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "VendorPanel:frankston-wayfinding-signage:2027-01-18",
@@ -62769,7 +62775,7 @@
       ],
       "seen_count": 3,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "dedup_key": "AusTender:AIR6002-LIFS-future-lead-in-fighter-rfi",
@@ -62831,8 +62837,8 @@
         "2026-12-18"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "Richmond-Shire-QLD:2627_03-cambridge-crossing",
@@ -62892,8 +62898,8 @@
         "2026-12-18"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "Noosa-Council:CN26284-fire-electrical-protection-services",
@@ -62953,8 +62959,8 @@
         "2026-12-18"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     }
   ],
   "discovered_sources": [
@@ -63016,7 +63022,7 @@
       ],
       "seen_count": 17,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Sydney Water — Current Tenders",
@@ -63058,24 +63064,24 @@
       ],
       "seen_count": 21,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
-      "source_name": "AusTender (Commonwealth)",
+      "source_name": "AusTender — Current Approaches to Market",
       "source_url": "https://www.tenders.gov.au/atm",
       "source_type": "gov-commonwealth",
-      "jurisdiction": "Commonwealth",
+      "jurisdiction": "Commonwealth of Australia",
       "platform": "AusTender",
       "access_method": "html",
-      "feed_or_api_url": null,
+      "feed_or_api_url": "https://data.gov.au/data/dataset/57ecafd2-fc67-4277-b39a-4758cd4e9083",
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Known Tier 1 portal; direct HTTPS again blocked (DNS denied), only cached WebSearch snapshots available.",
+      "how_discovered": "Canonical Tier-1 seed; re-confirmed via search. A machine-readable 'Open Approaches to Market' CSV exists on data.gov.au for authenticated/allowed fetches.",
       "recommended_check_frequency": "daily",
-      "notes": "Unreachable for live detail this run. Note: the AusTender Supplier Portal / GovPanels / CRIIS (help.tenders.gov.au) rollout continues — registration opened to all businesses from July 2026 — but tendering is still via AusTender.",
+      "notes": "Unreachable via WebFetch this run (host not in allowed network domains). The data.gov.au CSV export is the recommended machine-readable access path once fetching is enabled.",
       "state": "",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-19",
       "seen_dates": [
         "2026-06-25",
         "2026-06-26",
@@ -63130,11 +63136,12 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-19"
       ],
-      "seen_count": 54,
+      "seen_count": 55,
       "is_new_in_latest": false,
-      "active_in_latest": false
+      "active_in_latest": true
     },
     {
       "source_name": "Buying for Victoria",
@@ -63692,31 +63699,32 @@
       "active_in_latest": false
     },
     {
-      "source_name": "NBN Co — Partners and Suppliers",
+      "source_name": "NBN Co — Suppliers",
       "source_url": "https://www.nbnco.com.au/corporate-information/about-nbn-co/suppliers",
       "source_type": "gov-business-enterprise",
-      "jurisdiction": "Australia",
+      "jurisdiction": "Commonwealth of Australia",
       "platform": "custom",
       "access_method": "portal-registration",
       "feed_or_api_url": null,
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Tier 3 GBE check via WebSearch.",
-      "recommended_check_frequency": "weekly",
-      "notes": "Uses RFI/RFQ/RFP/RFT; specific opportunities not publicly listed. Recorded as portal only.",
+      "how_discovered": "Tier-2/3 GBE check; search re-confirmed NBN Co generally does not publish tenders openly and routes supplier engagement through direct contact / existing contract managers.",
+      "recommended_check_frequency": "monthly",
+      "notes": "Supplier enquiries: supplierpolicies@nbnco.com.au. Effectively registration/invitation-gated; no public opportunities to capture.",
       "first_seen": "2026-06-26",
-      "last_seen": "2026-09-09",
+      "last_seen": "2026-12-19",
       "seen_dates": [
         "2026-06-26",
         "2026-06-27",
         "2026-06-28",
         "2026-07-13",
         "2026-07-31",
-        "2026-09-09"
+        "2026-09-09",
+        "2026-12-19"
       ],
-      "seen_count": 6,
+      "seen_count": 7,
       "is_new_in_latest": false,
-      "active_in_latest": false
+      "active_in_latest": true
     },
     {
       "source_name": "Snowy Hydro — Current tenders",
@@ -64013,7 +64021,7 @@
       ],
       "seen_count": 73,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Transgrid — Suppliers (iBuy / SAP Ariba)",
@@ -64374,7 +64382,7 @@
       ],
       "seen_count": 35,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Sydney Trains — NSW eTendering",
@@ -64905,7 +64913,7 @@
       ],
       "seen_count": 11,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Sydney Harbour Federation Trust (Harbour Trust) - AusTender buyer",
@@ -66742,7 +66750,7 @@
       ],
       "seen_count": 32,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Tenders ACT",
@@ -67255,7 +67263,7 @@
       ],
       "seen_count": 43,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "SA Water - Supplier Portal",
@@ -68222,26 +68230,27 @@
       "active_in_latest": false
     },
     {
-      "source_name": "Port Authority of NSW Procurement",
+      "source_name": "Port Authority of New South Wales — Procurement",
       "source_url": "https://www.portauthoritynsw.com.au/doing-business/procurement",
       "source_type": "gov-business-enterprise",
       "jurisdiction": "New South Wales",
-      "platform": "NSW eTendering / own procurement",
+      "platform": "custom",
       "access_method": "html",
       "feed_or_api_url": null,
-      "is_new_source": true,
-      "confidence": "medium",
-      "how_discovered": "Ports sector search; GBE ports body procurement page.",
-      "recommended_check_frequency": "fortnightly",
-      "notes": "",
+      "is_new_source": false,
+      "confidence": "high",
+      "how_discovered": "Tier-2 ports check; re-confirmed buyer-originated procurement page with purchase terms and a procurement contact.",
+      "recommended_check_frequency": "monthly",
+      "notes": "Detail not captured — WebFetch blocked this run.",
       "first_seen": "2026-08-09",
-      "last_seen": "2026-08-09",
+      "last_seen": "2026-12-19",
       "seen_dates": [
-        "2026-08-09"
+        "2026-08-09",
+        "2026-12-19"
       ],
-      "seen_count": 1,
+      "seen_count": 2,
       "is_new_in_latest": false,
-      "active_in_latest": false
+      "active_in_latest": true
     },
     {
       "source_name": "Gateway by ICN (Industry Capability Network)",
@@ -68717,7 +68726,7 @@
       ],
       "seen_count": 11,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Quotations and Tenders Online (QTOL) — NT Government",
@@ -69435,7 +69444,7 @@
       ],
       "seen_count": 13,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Rio Tinto - Buy Local EOI Portal",
@@ -70528,7 +70537,7 @@
       ],
       "seen_count": 14,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "University of Adelaide E-Tendering (TenderLink)",
@@ -71056,7 +71065,7 @@
       ],
       "seen_count": 13,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Stadiums Queensland — Procurement (via QTenders/VendorPanel)",
@@ -71083,29 +71092,30 @@
       ],
       "seen_count": 6,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
-      "source_name": "Powerlink Queensland - Suppliers / Tenders",
+      "source_name": "Powerlink Queensland — Tenders",
       "source_url": "https://www.powerlink.com.au/tenders",
       "source_type": "gov-business-enterprise",
       "jurisdiction": "Queensland",
-      "platform": "VendorPanel (Queensland Procurement Solution)",
-      "access_method": "html",
+      "platform": "VendorPanel",
+      "access_method": "portal-registration",
       "feed_or_api_url": null,
-      "is_new_source": true,
+      "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Found via WebSearch of GBE procurement (electricity/transmission networks). State-owned transmission entity posting tenders via VendorPanel.",
+      "how_discovered": "Tier-2 GBE check; search confirmed Powerlink publishes its tenders via the Queensland Procurement Solution (VendorPanel) and takes supplier registrations there.",
       "recommended_check_frequency": "weekly",
-      "notes": "Buyer-originated GBE tenders page; suppliers register on VendorPanel to receive notifications. Not previously in the known-source list.",
+      "notes": "Transmission network GBE. Detail not captured — WebFetch blocked this run.",
       "first_seen": "2026-09-12",
-      "last_seen": "2026-09-12",
+      "last_seen": "2026-12-19",
       "seen_dates": [
-        "2026-09-12"
+        "2026-09-12",
+        "2026-12-19"
       ],
-      "seen_count": 1,
+      "seen_count": 2,
       "is_new_in_latest": false,
-      "active_in_latest": false
+      "active_in_latest": true
     },
     {
       "source_name": "John Holland (Victoria) - Subcontractor Portal",
@@ -71405,7 +71415,7 @@
       ],
       "seen_count": 11,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Forbes Shire Council (NSW) - Tenders & EOI via VendorPanel Marketplace",
@@ -72416,7 +72426,7 @@
       ],
       "seen_count": 15,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Livingstone Shire Council (QLD) - Contracts and Tenders",
@@ -75162,7 +75172,7 @@
       ],
       "seen_count": 14,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Liverpool Plains Shire Council — Procurement, tendering and contracts",
@@ -76392,7 +76402,7 @@
       ],
       "seen_count": 11,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "MAV Procurement (Municipal Association of Victoria) - panels & tenders",
@@ -76554,7 +76564,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Maranoa Regional Council (QLD) — Tenders",
@@ -76584,7 +76594,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "BAE Systems Australia — Suppliers / Approved Supplier List",
@@ -76614,7 +76624,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Defence Global Supply Chain (GSC) Program",
@@ -76644,7 +76654,7 @@
       ],
       "seen_count": 9,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Southern Downs Regional Council — Current Tenders",
@@ -76670,7 +76680,7 @@
       ],
       "seen_count": 5,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Litchfield Council (NT) — Tenders",
@@ -76695,7 +76705,7 @@
       ],
       "seen_count": 4,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Frankston City Council — Tenders (VendorPanel)",
@@ -76719,7 +76729,7 @@
       ],
       "seen_count": 3,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "NSW Rural Fire Service — Procurement (NSW eTendering)",
@@ -76743,7 +76753,7 @@
       ],
       "seen_count": 3,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "CRIIS — Contractor Reporting, Integrity Information Solution (Department of Finance)",
@@ -76767,7 +76777,7 @@
       ],
       "seen_count": 3,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Richmond Shire Council (QLD) — Tenders",
@@ -76788,8 +76798,8 @@
         "2026-12-18"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "source_name": "Noosa Council — Current Tenders",
@@ -76808,6 +76818,204 @@
       "last_seen": "2026-12-18",
       "seen_dates": [
         "2026-12-18"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": false,
+      "active_in_latest": false
+    },
+    {
+      "source_name": "Kane Constructions — Tenders",
+      "source_url": "https://www.kane.com.au/tenders",
+      "source_type": "construction-subcontract",
+      "jurisdiction": "Australia (VIC/NSW/QLD/ACT/SA)",
+      "platform": "custom",
+      "access_method": "html",
+      "feed_or_api_url": null,
+      "is_new_source": true,
+      "confidence": "high",
+      "how_discovered": "Web search for construction head-contractor subcontractor tender portals; Kane Constructions (national Tier-1 builder, multiple Master Builder of the Year awards) publishes current project tenders inviting subcontractor quotes.",
+      "recommended_check_frequency": "weekly",
+      "notes": "Buyer-originated head-contractor page; typically lists live projects seeking subcontractor/trade packages, often routed through EstimateOne. Detail not captured — WebFetch blocked this run.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "seen_dates": [
+        "2026-12-19"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "Diamantina Shire Council — Tenders",
+      "source_url": "https://www.diamantina.qld.gov.au/Council/Tenders",
+      "source_type": "gov-local",
+      "jurisdiction": "Queensland",
+      "platform": "custom",
+      "access_method": "html",
+      "feed_or_api_url": null,
+      "is_new_source": true,
+      "confidence": "high",
+      "how_discovered": "Web search surfaced a current Diamantina Shire tender (Bedourie Subdivision Roadworks) on the council's own tenders page — a remote western QLD council not previously in the known-source set.",
+      "recommended_check_frequency": "weekly",
+      "notes": "Small remote council; publishes directly on its own site (and likely VendorPanel). Opportunity detail not captured — WebFetch blocked this run.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "seen_dates": [
+        "2026-12-19"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "Regional Development Australia Tropical North — Tenders Open",
+      "source_url": "https://www.rdatropicalnorth.org.au/funding/tenders-open/",
+      "source_type": "public-sector-other",
+      "jurisdiction": "Queensland (Far North)",
+      "platform": "custom",
+      "access_method": "html",
+      "feed_or_api_url": null,
+      "is_new_source": true,
+      "confidence": "medium",
+      "how_discovered": "Web search for QLD tender opportunities returned RDA Tropical North's 'Tenders Open' page — a federally-funded regional development body that occasionally runs its own procurement.",
+      "recommended_check_frequency": "monthly",
+      "notes": "Regional Development Australia committee; low volume but buyer-originated. Detail not captured — WebFetch blocked this run.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "seen_dates": [
+        "2026-12-19"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "Queensland Digital Projects Dashboard — Tenders",
+      "source_url": "https://www.qld.gov.au/digitalprojectsdashboard/tenders",
+      "source_type": "gov-state",
+      "jurisdiction": "Queensland",
+      "platform": "custom",
+      "access_method": "html",
+      "feed_or_api_url": null,
+      "is_new_source": true,
+      "confidence": "high",
+      "how_discovered": "Web search for QLD government tenders surfaced the whole-of-government Digital Projects Dashboard, which exposes ICT-related procurement activity across QLD agencies.",
+      "recommended_check_frequency": "weekly",
+      "notes": "QLD Government transparency dashboard linking ICT project tenders (ultimately published on QTenders/VendorPanel). Useful ICT-category discovery surface. Detail not captured — WebFetch blocked this run.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "seen_dates": [
+        "2026-12-19"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "Autodesk BuildingConnected",
+      "source_url": "https://www.buildingconnected.com/",
+      "source_type": "construction-subcontract",
+      "jurisdiction": "Australia (and international)",
+      "platform": "BuildingConnected",
+      "access_method": "portal-registration",
+      "feed_or_api_url": null,
+      "is_new_source": true,
+      "confidence": "medium",
+      "how_discovered": "Web search on Australian construction tender platforms identified BuildingConnected (Autodesk) as a bid-management/tender network used by asset owners and head contractors to solicit and compare subcontractor tenders.",
+      "recommended_check_frequency": "monthly",
+      "notes": "Sibling platform to EstimateOne/iTWOcx for construction work packages; invitations are buyer-driven and account-gated. Record as a channel; individual packages require an authenticated account.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "seen_dates": [
+        "2026-12-19"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "Western Power — Tenders and Registrations of Interest",
+      "source_url": "https://www.westernpower.com.au/resources-education/suppliers/tenders-and-registrations-of-interest",
+      "source_type": "gov-business-enterprise",
+      "jurisdiction": "Western Australia",
+      "platform": "SAP-Ariba",
+      "access_method": "portal-registration",
+      "feed_or_api_url": null,
+      "is_new_source": false,
+      "confidence": "high",
+      "how_discovered": "Tier-2/3 GBE check; search confirmed Western Power runs sourcing via SAP Ariba (free account to respond) and lists individual tender/ROI pages.",
+      "recommended_check_frequency": "weekly",
+      "notes": "Account setup and responding to tender events is free; many categories use preferred-vendor arrangements. Individual opportunity detail not captured — WebFetch blocked this run.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "seen_dates": [
+        "2026-12-19"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "Transgrid — iBuy (SAP Ariba)",
+      "source_url": "https://www.transgrid.com.au/idemand",
+      "source_type": "gov-business-enterprise",
+      "jurisdiction": "New South Wales",
+      "platform": "SAP-Ariba",
+      "access_method": "portal-registration",
+      "feed_or_api_url": null,
+      "is_new_source": false,
+      "confidence": "high",
+      "how_discovered": "Tier-2/3 check; search confirmed Transgrid runs all sourcing/purchasing/invoicing through SAP Ariba, branded 'iBuy'. Suppliers require an ABN.",
+      "recommended_check_frequency": "weekly",
+      "notes": "Procurement enquiries: procurement.enquiries@transgrid.com.au. Opportunities are Ariba/login-gated; none captured — WebFetch blocked this run.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "seen_dates": [
+        "2026-12-19"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "EstimateOne — Tender Search",
+      "source_url": "https://estimateone.com/tender-search",
+      "source_type": "construction-subcontract",
+      "jurisdiction": "Australia",
+      "platform": "EstimateOne",
+      "access_method": "portal-registration",
+      "feed_or_api_url": null,
+      "is_new_source": false,
+      "confidence": "high",
+      "how_discovered": "Tier-3 construction check; re-confirmed as the leading AU platform where head contractors post subcontractor work packages (self-reports 900+ builders).",
+      "recommended_check_frequency": "weekly",
+      "notes": "Subcontractor packages are buyer-driven and require a (free) subcontractor account to view full detail. No packages captured — WebFetch blocked this run.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "seen_dates": [
+        "2026-12-19"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "Southern Ports Authority — Partner with us",
+      "source_url": "https://www.southernports.com.au/trade-with-us/partner-with-us",
+      "source_type": "gov-business-enterprise",
+      "jurisdiction": "Western Australia",
+      "platform": "custom",
+      "access_method": "html",
+      "feed_or_api_url": null,
+      "is_new_source": false,
+      "confidence": "high",
+      "how_discovered": "Tier-2 ports check; search confirmed Southern Ports advertises open tenders on Tenders WA with a pre-qualification step.",
+      "recommended_check_frequency": "monthly",
+      "notes": "Open tenders flow through Tenders WA (tenders.wa.gov.au). Detail not captured — WebFetch blocked this run.",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "seen_dates": [
+        "2026-12-19"
       ],
       "seen_count": 1,
       "is_new_in_latest": true,
