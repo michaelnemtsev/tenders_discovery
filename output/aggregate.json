@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "runs": [
     "2026-06-25",
     "2026-06-26",
@@ -190,34 +190,35 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
-  "run_count": 190,
+  "run_count": 191,
   "first_run": "2026-06-25",
-  "latest_run": "2026-12-31",
-  "latest_coverage_summary": "Covered Tier-1 government portals (Commonwealth AusTender; NSW, VIC, QLD, WA, SA, TAS, NT, ACT) and Tier-2 councils/GBEs/health, plus mandatory Tier-3 corporate (SAP Ariba, major miners, construction) via web search. Direct portal access was unavailable this run — all Australian tender portals resolved outside the session's allowed network domains, so WebFetch failed on every host (tenders.gov.au, tenders.vic.gov.au, finance.gov.au, vendorpanel.com.au all ENOTFOUND). All opportunities below were therefore surfaced via WebSearch and are captured at headline level only; no tender detail page or specification document could be opened, so deliverables, requirements, evaluation criteria and contacts are null/empty and must be verified on the live portal. Coverage is skewed by the Australian Christmas/New-Year shutdown: many agencies published little in the last 24–48h and most new activity clusters as January 2027 closing dates.",
+  "latest_run": "2027-01-01",
+  "latest_coverage_summary": "Tier-1 government portals (Commonwealth AusTender; NSW, VIC, QLD, WA, SA, TAS, NT, ACT) queried via WebSearch, plus Tier-2 councils/GBEs/health and mandatory Tier-3 corporate (SAP Ariba Discovery, BHP, EstimateOne). As in the previous run, EVERY Australian tender portal resolved outside the session's allowed network domains, so WebFetch failed on every host (tenders.gov.au, tenders.vic.gov.au, qld2032.com, sorell.tas.gov.au all ENOTFOUND). All opportunities below were therefore surfaced via WebSearch (some via aggregator discovery signals, then attributed to the buyer's own source) and are captured at HEADLINE LEVEL ONLY — no detail page or specification document could be opened, so deliverables, requirements, evaluation criteria, documents and contacts are null/empty and must be verified on the live portal. This run falls on the Sydney New-Year public holiday during the Australian Christmas/New-Year shutdown, so activity is light and new opportunity clusters around mid/late-January 2027 closing dates. NT (QTOL) and ACT Tenders were the most productive portals this run; QLD surfaced well via the qld2032.com QTenders signal.",
   "latest_run_metadata": {
-    "run_date": "2026-12-31",
-    "coverage_summary": "Covered Tier-1 government portals (Commonwealth AusTender; NSW, VIC, QLD, WA, SA, TAS, NT, ACT) and Tier-2 councils/GBEs/health, plus mandatory Tier-3 corporate (SAP Ariba, major miners, construction) via web search. Direct portal access was unavailable this run — all Australian tender portals resolved outside the session's allowed network domains, so WebFetch failed on every host (tenders.gov.au, tenders.vic.gov.au, finance.gov.au, vendorpanel.com.au all ENOTFOUND). All opportunities below were therefore surfaced via WebSearch and are captured at headline level only; no tender detail page or specification document could be opened, so deliverables, requirements, evaluation criteria and contacts are null/empty and must be verified on the live portal. Coverage is skewed by the Australian Christmas/New-Year shutdown: many agencies published little in the last 24–48h and most new activity clusters as January 2027 closing dates.",
-    "sources_checked": 17,
-    "tenders_found": 35,
-    "new_sources_found": 6,
-    "entries_pending_detail": 35,
+    "run_date": "2027-01-01",
+    "coverage_summary": "Tier-1 government portals (Commonwealth AusTender; NSW, VIC, QLD, WA, SA, TAS, NT, ACT) queried via WebSearch, plus Tier-2 councils/GBEs/health and mandatory Tier-3 corporate (SAP Ariba Discovery, BHP, EstimateOne). As in the previous run, EVERY Australian tender portal resolved outside the session's allowed network domains, so WebFetch failed on every host (tenders.gov.au, tenders.vic.gov.au, qld2032.com, sorell.tas.gov.au all ENOTFOUND). All opportunities below were therefore surfaced via WebSearch (some via aggregator discovery signals, then attributed to the buyer's own source) and are captured at HEADLINE LEVEL ONLY — no detail page or specification document could be opened, so deliverables, requirements, evaluation criteria, documents and contacts are null/empty and must be verified on the live portal. This run falls on the Sydney New-Year public holiday during the Australian Christmas/New-Year shutdown, so activity is light and new opportunity clusters around mid/late-January 2027 closing dates. NT (QTOL) and ACT Tenders were the most productive portals this run; QLD surfaced well via the qld2032.com QTenders signal.",
+    "sources_checked": 18,
+    "tenders_found": 20,
+    "new_sources_found": 4,
+    "entries_pending_detail": 20,
     "gaps": [
-      "CRITICAL: WebFetch could not reach ANY Australian tender portal this run — every host resolved outside the session's allowed network domains and failed DNS (ENOTFOUND). Confirmed on www.tenders.gov.au, www.tenders.vic.gov.au, www.finance.gov.au and www.vendorpanel.com.au. No detail pages or specification documents could be opened, so no deliverables/requirements/contacts could be extracted. To restore full-detail coverage, these portal domains must be added to the session's network/egress allowlist.",
-      "Because of the above, every opportunity is headline-level only and dates/scope are unverified against the live notice. Several aggregator sources showed conflicting closing dates (e.g. the NSW DPIRD shark-listening-station tender showed both a December 2026 and an 11 Jan 2027 date); these are flagged per-tender.",
-      "Tier-3 corporate (SAP Ariba Discovery, Coupa, Jaggaer, BHP/Rio Tinto/Fortescue/Woodside, Woolworths/Coles, banks/telcos): no publicly-visible open RFx surfaced via web search; opportunities are registration-gated or invitation-only and could not be read without authenticated sessions (and the portals were not fetchable). Invitation-only consultancy RFPs remain out of scope by design.",
-      "Construction head-contractor subcontractor packages (EstimateOne/E1, iTWOcx, BidContender): no current December 2026 trade packages surfaced via web search; these platforms require supplier login and were not fetchable.",
-      "Northern Territory: QTOL effectively closed for the holiday period (CAPS office closed 25 Dec 2026–1 Jan 2027; first post-break release/close 13 Jan 2027) — no open NT opportunities captured this run.",
-      "GBEs/water corporations (Sydney Water, Melbourne Water, Transgrid, NBN Co, Australia Post) and universities/TAFEs: not individually reachable; only North East Water (VIC) surfaced a current tender this run."
+      "CRITICAL (recurring): WebFetch could not reach ANY Australian tender portal or aggregator this run — every host resolved outside the session's allowed network domains and failed DNS (ENOTFOUND). Confirmed on www.tenders.gov.au, www.tenders.vic.gov.au, www.qld2032.com and sorell.tas.gov.au. No detail pages or specification documents could be opened, so no deliverables/requirements/evaluation-criteria/contacts could be extracted. To restore full-detail coverage, these portal domains must be added to the session's network/egress allowlist.",
+      "Because of the above, every opportunity is headline-level only; dates and scope are unverified against the live notice. Several listings showed conflicting dates (e.g. ACT PIHD0007322 showed both 28 Jan 2027 and 30 Jun 2027; NT reference OAG0724 appeared against two different projects/dates) — flagged per-tender.",
+      "Queensland opportunities were surfaced via the qld2032.com aggregator as a discovery signal and attributed to the buyer-originated QTenders/VendorPanel source; they could not be re-verified on the live portal and should be treated as provisional until confirmed.",
+      "Tier-3 corporate (SAP Ariba Discovery, Coupa, Jaggaer, BHP/Rio Tinto/Fortescue/Woodside, Woolworths/Coles, banks/telcos): no publicly-visible open RFx surfaced via WebSearch; opportunities are registration-gated or invitation-only and could not be read without authenticated sessions. Portals recorded in discovered_sources (access_method=portal-registration). Invitation-only consultancy RFPs remain out of scope by design.",
+      "Construction head-contractor subcontractor packages (EstimateOne/E1, iTWOcx, BidContender): EstimateOne reports ~205 new projects in the past week but all trade packages require a supplier login and were not publicly readable; none captured this run.",
+      "SA (Tenders SA) returned no Australian results (search dominated by South-Africa noise) and VIC returned only stale cached listings; NSW surfaced no new open opportunity. These Tier-1 jurisdictions are under-covered this run and deferred to the next run.",
+      "Universities/TAFEs: only forward procurement plans surfaced (Angliss, Gordon TAFE), no published tender with a January 2027 closing date; deferred.",
+      "GBEs/water corporations (Sydney Water, Melbourne Water, NBN Co, Australia Post): only indicative pipeline/plan dates surfaced, no confirmed open RFx this run (Power and Water NT and Urban Utilities QLD were the exceptions, captured above)."
     ],
     "recommended_seed_additions": [
-      "North East Water e-tendering (VIC water corporation) — https://www.newater.com.au/about-us/doing-business-with-us",
-      "AEMO Services — NSW Electricity Infrastructure Roadmap / Consumer Trustee tenders — https://www.aemoservices.com.au/",
-      "Alpine Resorts Victoria (procurement via Buying for Victoria)",
-      "Ports Victoria (procurement via Buying for Victoria)",
-      "Victorian WorkCover Authority / WorkSafe Victoria (procurement via Buying for Victoria)",
-      "Broken Hill City Council (NSW, VendorPanel)"
+      "Stadiums Queensland — procurement via QTenders/VendorPanel (https://www.stadiums.qld.gov.au)",
+      "QBuild (Queensland Government building & construction) — QTenders/VendorPanel",
+      "WA Country Health Service — tenders via Tenders WA (https://www.wacountry.health.wa.gov.au)",
+      "Queensland Parliamentary Service — fit-out/facilities procurement via QTenders/VendorPanel"
     ]
   },
   "months": [
@@ -254,6 +255,11 @@
     {
       "month": "2026-12",
       "new_tenders": 190,
+      "active_tenders": 0
+    },
+    {
+      "month": "2027-01",
+      "new_tenders": 20,
       "active_tenders": 0
     }
   ],
@@ -67734,8 +67740,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "buy.nsw:stockton-beach-sand-nourishment-stage2",
@@ -67793,8 +67799,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "buy.nsw:DICT-8095-ict-professional-services-2.0",
@@ -67852,8 +67858,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "buy.nsw:forestry-corp-enterprise-systems-upgrade",
@@ -67910,8 +67916,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "buy.nsw:mandalong-road-upgrade-rft",
@@ -67969,8 +67975,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "buy.nsw:telco-authority-operational-telecommunications",
@@ -68027,8 +68033,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "buy.nsw:swansea-swim-centre-expansion",
@@ -68086,8 +68092,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "AusTender:dfat-sea-maritime-support-unit-reoi",
@@ -68146,8 +68152,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "AusTender:defence-rockdale-training-depot-refurbishment",
@@ -68205,8 +68211,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "AusTender:aad-rft-2027-01-12",
@@ -68264,8 +68270,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "AusTender:aec-customised-plastic-bags-rft",
@@ -68323,8 +68329,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.vic:DOT44363-barr-creek-bridge-replacement",
@@ -68382,8 +68388,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.vic:FOL263030-occ-rehab-provider-panel-2027",
@@ -68441,8 +68447,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.vic:ARV-26-MBAR-SWMP-mt-buller-stormwater",
@@ -68500,8 +68506,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.vic:T421521-ports-victoria-navaids",
@@ -68559,8 +68565,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.vic:CFA-2025-0153-toorloo-fire-station",
@@ -68618,8 +68624,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "northeastwater:CT10618-rutherglen-wwtp-upgrade",
@@ -68677,8 +68683,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.vic:port-campbell-jetty-rebuild",
@@ -68736,8 +68742,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "qtenders:qld-health-food-beverage-panel-2027",
@@ -68796,8 +68802,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "vendorpanel:qld-revenue-office-qualtrics-xm",
@@ -68855,8 +68861,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "vendorpanel:bundaberg-TEN-3209-cements",
@@ -68914,8 +68920,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "vendorpanel:bundaberg-TEN-3174-biosolids-removal",
@@ -68974,8 +68980,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "vendorpanel:logan-city-council-2027-01-11",
@@ -69032,8 +69038,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "vendorpanel:blackall-tambo-trade-services-panel",
@@ -69091,8 +69097,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.wa:pilbara-photography-services-2027-01",
@@ -69149,8 +69155,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.wa:perth-metropolitan-refurbishment-2027-01-21",
@@ -69207,8 +69213,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.sa:cwms-stage2-recycled-water-far-north",
@@ -69266,8 +69272,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "vendorpanel:onkaparinga-internal-audit-services",
@@ -69325,8 +69331,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.tas:RFT243-huonville-town-hall-redevelopment",
@@ -69384,8 +69390,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.tas:hoblers-bridge-netball-roof-renewal",
@@ -69443,8 +69449,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "tenders.tas:DOH-6107-electricity-retail-services",
@@ -69502,8 +69508,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "vendorpanel:broken-hill-VP537847-road-rehabilitation",
@@ -69561,8 +69567,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "vendorpanel:cessnock-wollombi-road-project-manager",
@@ -69620,8 +69626,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "vendorpanel:shire-halls-creek-2027-01-18",
@@ -69678,8 +69684,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "dedup_key": "aemoservices:nsw-eir-tender10-renewable-generation",
@@ -69737,6 +69743,1181 @@
         "2026-12-31"
       ],
       "seen_count": 1,
+      "is_new_in_latest": false,
+      "active_in_latest": false
+    },
+    {
+      "dedup_key": "qtol-nt:T26-1438-victoria-hwy-pavement",
+      "source_name": "NT Quotations and Tenders Online (QTOL)",
+      "source_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "source_type": "gov-state",
+      "jurisdiction": "NT",
+      "state": "NT",
+      "tender_id": "T26-1438",
+      "tender_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "access": "public",
+      "title": "Victoria Highway — pavement strengthening and widening (Katherine Region)",
+      "buyer": "NT Department of Logistics and Infrastructure",
+      "buyer_url": "",
+      "category": "Civil construction / roads",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Pavement strengthening and widening works on the Victoria Highway in the Katherine region.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-20",
+      "closing_time": "2:00 PM ACST",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Katherine Region, NT",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "roads",
+        "civil",
+        "NT"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of QTOL current-tender listings; buyer-originated NT government portal.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtol-nt:T26-1341-acacia-hills-shade-structure",
+      "source_name": "NT Quotations and Tenders Online (QTOL)",
+      "source_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "source_type": "gov-state",
+      "jurisdiction": "NT",
+      "state": "NT",
+      "tender_id": "Quote T26-1341",
+      "tender_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "access": "public",
+      "title": "Roof shade structure with fan — Acacia Hills Bushfires NT headquarters (Darwin Region)",
+      "buyer": "NT Government (Bushfires NT)",
+      "buyer_url": "",
+      "category": "Building / minor works",
+      "category_codes": [],
+      "procurement_type": "RFQ",
+      "current_status": "open",
+      "description": "Supply and installation of a roof shade structure with fan at the Acacia Hills Bushfires NT headquarters.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-20",
+      "closing_time": "2:00 PM ACST",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Acacia Hills, Darwin Region, NT",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "building",
+        "NT"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of QTOL listings; buyer-originated NT government portal.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtol-nt:T26-1351-arapunya-road",
+      "source_name": "NT Quotations and Tenders Online (QTOL)",
+      "source_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "source_type": "gov-state",
+      "jurisdiction": "NT",
+      "state": "NT",
+      "tender_id": "T26-1351",
+      "tender_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "access": "public",
+      "title": "Arapunya Road — lift, re-sheet and drainage repairs (Alice Springs Region)",
+      "buyer": "NT Department of Logistics and Infrastructure",
+      "buyer_url": "",
+      "category": "Civil construction / roads",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Lift, re-sheeting and drainage repair works on Arapunya Road in the Alice Springs region.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-18",
+      "closing_time": "2:00 PM ACST",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Alice Springs Region, NT",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "roads",
+        "civil",
+        "NT"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of QTOL listings; buyer-originated NT government portal.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtol-nt:OAG0724-pawc-water-sewer-sampling",
+      "source_name": "NT Quotations and Tenders Online (QTOL)",
+      "source_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "source_type": "gov-business-enterprise",
+      "jurisdiction": "NT",
+      "state": "NT",
+      "tender_id": "OAG0724",
+      "tender_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "access": "public",
+      "title": "Water and sewer sample collection — Katherine and Darwin (EOI)",
+      "buyer": "Power and Water Corporation",
+      "buyer_url": "https://www.powerwater.com.au",
+      "category": "Environmental / laboratory services",
+      "category_codes": [],
+      "procurement_type": "EOI",
+      "current_status": "open",
+      "description": "Expression of interest for water and sewer sample collection services in Katherine and Darwin.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-18",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Katherine and Darwin, NT",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "water",
+        "GBE",
+        "NT"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of QTOL listings; Power and Water Corporation (NT GBE) posting on the NT portal.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them. NOTE: the reference OAG0724 also appeared in search results against a Wurrumiyanga substation project closing 28/01/2027 — the number may be duplicated or mis-indexed; verify on the portal.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtol-nt:NTG26-0308-asp-correctional-desludging",
+      "source_name": "NT Quotations and Tenders Online (QTOL)",
+      "source_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "source_type": "gov-state",
+      "jurisdiction": "NT",
+      "state": "NT",
+      "tender_id": "NTG26-0308",
+      "tender_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "access": "public",
+      "title": "Desludging of wastewater treatment ponds — Alice Springs Correctional Centre",
+      "buyer": "NT Department of Mining and Energy",
+      "buyer_url": "",
+      "category": "Environmental / waste services",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Desludging of wastewater treatment ponds at the Alice Springs Correctional Centre.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-13",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Alice Springs, NT",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "waste",
+        "water",
+        "NT"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of QTOL contract listings; buyer-originated NT government portal.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtol-nt:RFI26-0168-energy-client-portal",
+      "source_name": "NT Quotations and Tenders Online (QTOL)",
+      "source_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "source_type": "gov-state",
+      "jurisdiction": "NT",
+      "state": "NT",
+      "tender_id": "RFI26-0168",
+      "tender_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "access": "public",
+      "title": "Energy Client Portal (Request for Information)",
+      "buyer": "NT Government",
+      "buyer_url": "",
+      "category": "ICT",
+      "category_codes": [],
+      "procurement_type": "RFI",
+      "current_status": "open",
+      "description": "Request for information relating to an Energy Client Portal, based in Darwin.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-15",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Darwin, NT",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "ICT",
+        "RFI",
+        "NT"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of QTOL current listings; buyer-originated NT government portal.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them. This is an RFI (market information), not a binding solicitation.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "tenders.act:PIHD0007322-digital-canberra-rft",
+      "source_name": "ACT Tenders",
+      "source_url": "https://www.tenders.act.gov.au/tenders/open",
+      "source_type": "gov-state",
+      "jurisdiction": "ACT",
+      "state": "ACT",
+      "tender_id": "PIHD0007322",
+      "tender_url": "https://www.tenders.act.gov.au/tenders/open",
+      "access": "public",
+      "title": "Digital Canberra — request for tender (PIHD0007322)",
+      "buyer": "Digital Canberra (ACT Government)",
+      "buyer_url": "",
+      "category": "ICT / digital",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "ACT Government request for tender issued by Digital Canberra.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-28",
+      "closing_time": "2:00 PM",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "ACT",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "ICT",
+        "ACT"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of ACT Tenders open listings; buyer-originated ACT government portal.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them. A separate ACT listing showed the same reference with a 30 June 2027 closing date; verify which is current. Title/scope not captured (portal unreachable).",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "tenders.act:PICE0014979-city-environment",
+      "source_name": "ACT Tenders",
+      "source_url": "https://www.tenders.act.gov.au/tenders/open",
+      "source_type": "gov-state",
+      "jurisdiction": "ACT",
+      "state": "ACT",
+      "tender_id": "PICE0014979",
+      "tender_url": "https://www.tenders.act.gov.au/tenders/open",
+      "access": "public",
+      "title": "City and Environment Directorate tender (PICE0014979)",
+      "buyer": "ACT City and Environment Directorate",
+      "buyer_url": "",
+      "category": "",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-21",
+      "closing_time": "2:00 PM",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "ACT",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "ACT"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of ACT Tenders open listings; buyer-originated ACT government portal.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them. Title/scope not captured (portal unreachable).",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "tenders.act:PIJC0014558-justice-community-safety",
+      "source_name": "ACT Tenders",
+      "source_url": "https://www.tenders.act.gov.au/tenders/open",
+      "source_type": "gov-state",
+      "jurisdiction": "ACT",
+      "state": "ACT",
+      "tender_id": "PIJC0014558",
+      "tender_url": "https://www.tenders.act.gov.au/tenders/open",
+      "access": "public",
+      "title": "Justice and Community Safety Directorate tender (PIJC0014558)",
+      "buyer": "ACT Justice and Community Safety Directorate",
+      "buyer_url": "",
+      "category": "",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-21",
+      "closing_time": "2:00 PM",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "ACT",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "ACT"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of ACT Tenders open listings; buyer-originated ACT government portal.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them. Title/scope not captured (portal unreachable).",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtenders:SE004-qcc-hostile-vehicle-mitigation",
+      "source_name": "QTenders (Queensland Government)",
+      "source_url": "https://qtenders.epw.qld.gov.au",
+      "source_type": "gov-state",
+      "jurisdiction": "QLD",
+      "state": "QLD",
+      "tender_id": "SE004",
+      "tender_url": "https://qtenders.epw.qld.gov.au",
+      "access": "public",
+      "title": "QCC Security Enhancements — Hostile Vehicle Mitigation",
+      "buyer": "Queensland Government",
+      "buyer_url": "",
+      "category": "Security / construction",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Security enhancement works involving hostile vehicle mitigation.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-15",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "QLD",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "security",
+        "construction",
+        "QLD"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Surfaced via the qld2032.com QTenders aggregation (discovery signal); recorded against the buyer-originated QTenders portal, not the aggregator.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them. Buyer detail surfaced via an aggregator; treat as unconfirmed until verified on QTenders.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtenders:VP494544-qld-health-nutrition-vitamins",
+      "source_name": "QTenders / VendorPanel (Queensland Health)",
+      "source_url": "https://www.health.qld.gov.au/system-governance/business-opportunities/current-tenders",
+      "source_type": "health",
+      "jurisdiction": "QLD",
+      "state": "QLD",
+      "tender_id": "VP494544",
+      "tender_url": "https://www.health.qld.gov.au/system-governance/business-opportunities/current-tenders",
+      "access": "public",
+      "title": "Supply of nutrition and vitamin products",
+      "buyer": "Queensland Health",
+      "buyer_url": "",
+      "category": "Health / medical supplies",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Supply of nutrition and vitamin products to Queensland Health.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-18",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "QLD",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "health",
+        "supplies",
+        "QLD"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Surfaced via qld2032.com discovery signal; recorded against the buyer-originated Queensland Health / VendorPanel source.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them. VendorPanel reference; verify on QTenders/VendorPanel.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtenders:VP535339-stadiums-qld-first-aid-qcb",
+      "source_name": "QTenders / VendorPanel (Stadiums Queensland)",
+      "source_url": "https://qtenders.epw.qld.gov.au",
+      "source_type": "gov-business-enterprise",
+      "jurisdiction": "QLD",
+      "state": "QLD",
+      "tender_id": "VP535339",
+      "tender_url": "https://qtenders.epw.qld.gov.au",
+      "access": "public",
+      "title": "First aid services for events — Queensland Country Bank Stadium",
+      "buyer": "Stadiums Queensland",
+      "buyer_url": "",
+      "category": "Event / medical services",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Provision of first aid services for events at Queensland Country Bank Stadium (Townsville).",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-25",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Townsville, QLD",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "events",
+        "health",
+        "QLD"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Surfaced via qld2032.com discovery signal; recorded against buyer-originated Stadiums Queensland / VendorPanel.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtenders:VP535535-stadiums-qld-venue-mgmt-sleeman",
+      "source_name": "QTenders / VendorPanel (Stadiums Queensland)",
+      "source_url": "https://qtenders.epw.qld.gov.au",
+      "source_type": "gov-business-enterprise",
+      "jurisdiction": "QLD",
+      "state": "QLD",
+      "tender_id": "VP535535",
+      "tender_url": "https://qtenders.epw.qld.gov.au",
+      "access": "public",
+      "title": "Venue management system — Sleeman Sports Complex",
+      "buyer": "Stadiums Queensland",
+      "buyer_url": "",
+      "category": "ICT / venue management",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Supply of a venue management system for the Sleeman Sports Complex.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-11",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Chandler, QLD",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "ICT",
+        "QLD"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Surfaced via qld2032.com discovery signal; recorded against buyer-originated Stadiums Queensland / VendorPanel.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtenders:VP535572-qld-parliament-surfers-office-fitout",
+      "source_name": "QTenders / VendorPanel (Queensland Parliamentary Service)",
+      "source_url": "https://qtenders.epw.qld.gov.au",
+      "source_type": "gov-state",
+      "jurisdiction": "QLD",
+      "state": "QLD",
+      "tender_id": "VP535572",
+      "tender_url": "https://qtenders.epw.qld.gov.au",
+      "access": "public",
+      "title": "Fit-out and relocation — Surfers Paradise electorate office",
+      "buyer": "Queensland Parliamentary Service",
+      "buyer_url": "",
+      "category": "Building / fit-out",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Fit-out and relocation of the Surfers Paradise electorate office.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-25",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Surfers Paradise, QLD",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "fit-out",
+        "QLD"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Surfaced via qld2032.com discovery signal; recorded against buyer-originated Queensland Parliamentary Service / VendorPanel.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtenders:VP534802-tmr-back-creek-tanduringie-bridge",
+      "source_name": "QTenders / VendorPanel (Transport and Main Roads)",
+      "source_url": "https://www.tmr.qld.gov.au/business-industry/business-with-us/tenders-and-contracts",
+      "source_type": "gov-state",
+      "jurisdiction": "QLD",
+      "state": "QLD",
+      "tender_id": "VP534802",
+      "tender_url": "https://www.tmr.qld.gov.au/business-industry/business-with-us/tenders-and-contracts",
+      "access": "public",
+      "title": "Back Creek and Tanduringie Creek bridge upgrade",
+      "buyer": "Queensland Department of Transport and Main Roads",
+      "buyer_url": "",
+      "category": "Civil construction / bridges",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Upgrade of bridges at Back Creek and Tanduringie Creek.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-20",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "QLD",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "roads",
+        "bridges",
+        "civil",
+        "QLD"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Surfaced via qld2032.com discovery signal; recorded against buyer-originated TMR / VendorPanel.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtenders:VP535281-qbuild-mount-isa-carport-dc",
+      "source_name": "QTenders / VendorPanel (QBuild)",
+      "source_url": "https://qtenders.epw.qld.gov.au",
+      "source_type": "gov-state",
+      "jurisdiction": "QLD",
+      "state": "QLD",
+      "tender_id": "VP535281",
+      "tender_url": "https://qtenders.epw.qld.gov.au",
+      "access": "public",
+      "title": "Carport design and construct — Mount Isa",
+      "buyer": "QBuild (Queensland Government)",
+      "buyer_url": "",
+      "category": "Building / construction",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Design and construct of a carport at Mount Isa.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-15",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Mount Isa, QLD",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "construction",
+        "QLD"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Surfaced via qld2032.com discovery signal; recorded against buyer-originated QBuild / VendorPanel.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "qtenders:VP535680-urban-utilities-streambank-eoi",
+      "source_name": "QTenders / VendorPanel (Urban Utilities)",
+      "source_url": "https://urbanutilities.com.au/about-us/information-for-suppliers/becoming-a-supplier",
+      "source_type": "gov-business-enterprise",
+      "jurisdiction": "QLD",
+      "state": "QLD",
+      "tender_id": "VP535680",
+      "tender_url": "https://urbanutilities.com.au/about-us/information-for-suppliers/becoming-a-supplier",
+      "access": "public",
+      "title": "Streambank restoration (Expression of Interest)",
+      "buyer": "Urban Utilities",
+      "buyer_url": "",
+      "category": "Environmental / civil",
+      "category_codes": [],
+      "procurement_type": "EOI",
+      "current_status": "open",
+      "description": "Expression of interest for streambank restoration works.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-07",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "South East QLD",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "water",
+        "environment",
+        "GBE",
+        "QLD"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Surfaced via qld2032.com discovery signal; recorded against buyer-originated Urban Utilities / VendorPanel.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "sorell-council:C-27-LI-002-dodges-ferry-lighting",
+      "source_name": "Sorell Council — Tenders & EOI",
+      "source_url": "https://sorell.tas.gov.au/tenders",
+      "source_type": "gov-local",
+      "jurisdiction": "Sorell Council",
+      "state": "TAS",
+      "tender_id": "C-27-LI-002",
+      "tender_url": "https://sorell.tas.gov.au/tenders",
+      "access": "public",
+      "title": "Dodges Ferry Recreation Ground — lighting",
+      "buyer": "Sorell Council",
+      "buyer_url": "https://sorell.tas.gov.au",
+      "category": "Sports lighting / electrical",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Supply and installation of lighting at the Dodges Ferry Recreation Ground.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-05",
+      "closing_time": "2:00 PM",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Dodges Ferry, TAS",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "lighting",
+        "sport",
+        "local-government",
+        "TAS"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of Sorell Council's tenders page; buyer-originated local-government source.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "sorell-council:C-27-T-001-carlton-river-road",
+      "source_name": "Sorell Council — Tenders & EOI",
+      "source_url": "https://sorell.tas.gov.au/tenders",
+      "source_type": "gov-local",
+      "jurisdiction": "Sorell Council",
+      "state": "TAS",
+      "tender_id": "C-27-T-001",
+      "tender_url": "https://sorell.tas.gov.au/tenders",
+      "access": "public",
+      "title": "Carlton River Road reconstruction",
+      "buyer": "Sorell Council",
+      "buyer_url": "https://sorell.tas.gov.au",
+      "category": "Civil construction / roads",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Reconstruction works on Carlton River Road.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": null,
+      "closing_date": "2027-01-15",
+      "closing_time": "2:00 PM",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Carlton River, TAS",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "roads",
+        "civil",
+        "local-government",
+        "TAS"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Discovered via WebSearch of Sorell Council's tenders page; buyer-originated local-government source.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "dedup_key": "tenders.wa:wachs-kalgoorlie-generator-install-2027",
+      "source_name": "Tenders WA (WA Country Health Service)",
+      "source_url": "https://www.tenders.wa.gov.au/watenders/index.do",
+      "source_type": "health",
+      "jurisdiction": "WA",
+      "state": "WA",
+      "tender_id": "",
+      "tender_url": "https://www.tenders.wa.gov.au/watenders/index.do",
+      "access": "public",
+      "title": "Kalgoorlie Health Campus — generator installation",
+      "buyer": "WA Country Health Service",
+      "buyer_url": "",
+      "category": "Building services / electrical",
+      "category_codes": [],
+      "procurement_type": "RFT",
+      "current_status": "open",
+      "description": "Installation of a generator at the Kalgoorlie Health Campus.",
+      "deliverables_summary": "",
+      "key_deliverables": [],
+      "scope_of_work": "",
+      "requirements": [],
+      "eligibility": "",
+      "evaluation_criteria": [],
+      "value": null,
+      "value_currency": "AUD",
+      "contract_term": "",
+      "contract_start": null,
+      "contract_end": null,
+      "publish_date": "2026-12-24",
+      "closing_date": "2027-01-29",
+      "closing_time": "",
+      "questions_due": null,
+      "briefing": "",
+      "submission_method": "",
+      "lodgement_url": "",
+      "documents": [],
+      "mandatory_conditions": [],
+      "delivery_location": "Kalgoorlie, WA",
+      "contact_name": "",
+      "contact_email": "",
+      "contact_phone": "",
+      "tags": [
+        "health",
+        "electrical",
+        "WA"
+      ],
+      "first_seen": "2027-01-01",
+      "detail_source": "",
+      "reasoning": "Surfaced via WebSearch (GlobalTenders aggregator as discovery signal); recorded against the buyer-originated WA Country Health Service listing on Tenders WA.",
+      "notes": "Headline-level only. Surfaced via WebSearch; the live buyer portal was unreachable this run (host resolved outside the session's allowed network domains / ENOTFOUND), so no detail page or specification document could be opened. Dates, scope, deliverables, requirements and contacts are unverified against the live notice — confirm on the portal before relying on them. Publish date 24 Dec 2026 per aggregator; tender ID not captured. Verify on Tenders WA.",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
       "is_new_in_latest": true,
       "active_in_latest": true
     }
@@ -69768,17 +70949,17 @@
       "source_name": "buy.nsw / NSW eTendering",
       "source_url": "https://www.tenders.nsw.gov.au",
       "source_type": "gov-state",
-      "jurisdiction": "New South Wales",
+      "jurisdiction": "NSW",
       "platform": "buy.nsw",
       "access_method": "html",
       "feed_or_api_url": null,
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Known Tier 1 seed; attempted this run.",
+      "how_discovered": "Canonical seed source; queried via WebSearch.",
       "recommended_check_frequency": "daily",
-      "notes": "Live portal unreachable (WebFetch blocked). PBD-2025-04 mandates all open NSW tender opportunities be published on the buy NSW Tenders module (fully effective from 1 July 2026).",
+      "notes": "Direct WebFetch failed (host outside session allowlist). No new open NSW opportunity surfaced via search this run.",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
       "seen_dates": [
         "2026-06-25",
         "2026-08-15",
@@ -69798,11 +70979,12 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-26",
-        "2026-12-28"
+        "2026-12-28",
+        "2027-01-01"
       ],
-      "seen_count": 19,
+      "seen_count": 20,
       "is_new_in_latest": false,
-      "active_in_latest": false
+      "active_in_latest": true
     },
     {
       "source_name": "Sydney Water - Current Tenders (SAP Ariba)",
@@ -69854,15 +71036,15 @@
       "jurisdiction": "Commonwealth",
       "platform": "AusTender",
       "access_method": "html",
-      "feed_or_api_url": "https://www.tenders.gov.au/atm/search/rss",
+      "feed_or_api_url": null,
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Known Tier-1 seed portal (re-checked).",
+      "how_discovered": "Canonical seed source; queried via WebSearch (portal itself unreachable this run).",
       "recommended_check_frequency": "daily",
-      "notes": "Could not be fetched this run — host outside the session's allowed network domains (WebFetch DNS failure). Covered via web search only.",
+      "notes": "Direct WebFetch failed (host outside session allowlist / ENOTFOUND).",
       "state": "",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "seen_dates": [
         "2026-06-25",
         "2026-06-26",
@@ -69922,9 +71104,10 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "seen_count": 59,
+      "seen_count": 60,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -69938,11 +71121,11 @@
       "feed_or_api_url": null,
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Known Tier-1 seed portal (re-checked).",
+      "how_discovered": "Canonical seed source; queried via WebSearch.",
       "recommended_check_frequency": "daily",
-      "notes": "Could not be fetched this run (network policy). Covered via web search only.",
+      "notes": "Direct WebFetch failed (host outside session allowlist). Only stale cached listings surfaced via search.",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "seen_dates": [
         "2026-06-25",
         "2026-06-26",
@@ -69973,9 +71156,10 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "seen_count": 30,
+      "seen_count": 31,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -69989,11 +71173,11 @@
       "feed_or_api_url": null,
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Known Tier-1 seed portal (re-checked).",
+      "how_discovered": "Canonical seed source; queried via WebSearch.",
       "recommended_check_frequency": "daily",
-      "notes": "Not fetchable this run (network policy); web search only.",
+      "notes": "Direct WebFetch failed (host outside session allowlist).",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "seen_dates": [
         "2026-06-25",
         "2026-06-26",
@@ -70013,9 +71197,10 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "seen_count": 19,
+      "seen_count": 20,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -70064,7 +71249,7 @@
       "active_in_latest": false
     },
     {
-      "source_name": "SAP Ariba / SAP Business Network Discovery",
+      "source_name": "SAP Ariba Discovery / SAP Business Network Discovery",
       "source_url": "https://service.ariba.com/Discovery.aw/",
       "source_type": "corporate",
       "jurisdiction": "Global/Australia",
@@ -70073,12 +71258,12 @@
       "feed_or_api_url": null,
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Mandatory Tier-3 check (re-checked).",
-      "recommended_check_frequency": "weekly",
-      "notes": "Largest corporate RFx posting board. No publicly-visible Australian opportunity surfaced via web search this run; full detail requires a free supplier account. Portal page not fetchable this run (network policy).",
+      "how_discovered": "Mandatory Tier-3 check.",
+      "recommended_check_frequency": "daily",
+      "notes": "No publicly-visible Australian open RFx surfaced via WebSearch this run; full visibility requires an authenticated supplier session.",
       "state": "",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "seen_dates": [
         "2026-06-25",
         "2026-06-26",
@@ -70183,27 +71368,28 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "seen_count": 104,
+      "seen_count": 105,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
     {
-      "source_name": "BHP - Find Opportunities (SAP Ariba + GCMS, MyPass, Local Buying Program)",
+      "source_name": "BHP — Find Opportunities (SAP Ariba + GCMS)",
       "source_url": "https://www.bhp.com/suppliers/find-opportunities",
       "source_type": "corporate",
-      "jurisdiction": "Australia (mining/resources)",
+      "jurisdiction": "Australia",
       "platform": "SAP-Ariba / GCMS",
       "access_method": "portal-registration",
       "feed_or_api_url": null,
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Canonical Tier 3 seed (MANDATORY). Swept this run - suppliers invited by email to GCMS; MyPass used for Nickel West/Spence worker provisioning; Local Buying Program for small local businesses.",
+      "how_discovered": "Mandatory Tier-3 major-buyer check.",
       "recommended_check_frequency": "weekly",
-      "notes": "All individual opportunities registration/invitation-gated; portal recorded, no corporate tenders fabricated.",
+      "notes": "Opportunities are registration-gated; no public RFx readable without an authenticated session.",
       "first_seen": "2026-06-25",
-      "last_seen": "2026-12-26",
+      "last_seen": "2027-01-01",
       "seen_dates": [
         "2026-06-25",
         "2026-06-26",
@@ -70242,11 +71428,12 @@
         "2026-12-08",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2027-01-01"
       ],
-      "seen_count": 38,
+      "seen_count": 39,
       "is_new_in_latest": false,
-      "active_in_latest": false
+      "active_in_latest": true
     },
     {
       "source_name": "Qantas — Procurement (Coupa Supplier Portal)",
@@ -70732,21 +71919,21 @@
       "active_in_latest": false
     },
     {
-      "source_name": "VendorPanel Public Tenders",
+      "source_name": "VendorPanel — public tenders (councils)",
       "source_url": "https://www.vendorpanel.com.au/publictenders.aspx",
       "source_type": "gov-local",
       "jurisdiction": "Australia-wide",
       "platform": "VendorPanel",
-      "access_method": "rss",
-      "feed_or_api_url": "https://www.vendorpanel.com.au/PublicTendersRssV2.aspx?mode=all",
+      "access_method": "html",
+      "feed_or_api_url": null,
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Known Tier-2 platform for councils (re-checked).",
+      "how_discovered": "Known platform; Noosa and Maranoa council items surfaced via WebSearch.",
       "recommended_check_frequency": "daily",
-      "notes": "RSS feed could not be fetched this run (host outside allowed network domains). Council tenders below were surfaced via web search instead.",
+      "notes": "Primary local-government channel; direct WebFetch failed (host outside allowlist).",
       "state": "",
       "first_seen": "2026-06-26",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "seen_dates": [
         "2026-06-26",
         "2026-06-27",
@@ -70825,9 +72012,10 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "seen_count": 78,
+      "seen_count": 79,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -71137,20 +72325,20 @@
       "active_in_latest": false
     },
     {
-      "source_name": "Tenders ACT",
+      "source_name": "ACT Tenders",
       "source_url": "https://www.tenders.act.gov.au/tenders/open",
       "source_type": "gov-state",
       "jurisdiction": "ACT",
-      "platform": "Tenders ACT",
+      "platform": "ACT Tenders",
       "access_method": "html",
       "feed_or_api_url": null,
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Known Tier-1 seed portal (re-checked).",
+      "how_discovered": "Canonical seed source; open listings surfaced via WebSearch.",
       "recommended_check_frequency": "daily",
-      "notes": "Not fetchable this run (network policy); web search only.",
+      "notes": "Three January 2027 closings captured at headline level.",
       "first_seen": "2026-06-28",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "seen_dates": [
         "2026-06-28",
         "2026-07-18",
@@ -71195,9 +72383,10 @@
         "2026-12-25",
         "2026-12-26",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ],
-      "seen_count": 44,
+      "seen_count": 45,
       "is_new_in_latest": false,
       "active_in_latest": true
     },
@@ -81750,24 +82939,25 @@
       "source_name": "EstimateOne (construction subcontractor packages)",
       "source_url": "https://estimateone.com",
       "source_type": "construction-subcontract",
-      "jurisdiction": "National",
+      "jurisdiction": "Australia",
       "platform": "EstimateOne",
       "access_method": "portal-registration",
       "feed_or_api_url": null,
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Canonical construction e-tendering platform; confirmed this run as the channel Tier-1/mid-tier builders (e.g. Kane Constructions) use to invite subcontractor quotes. Listings visible but head-contractor attribution and documents are behind supplier login.",
+      "how_discovered": "Mandatory Tier-3 construction check.",
       "recommended_check_frequency": "weekly",
-      "notes": "Buyer-originated subcontract work packages from head contractors. Opportunity detail requires a (free) subcontractor account, so individual packages are registration-gated; recorded as a source, not captured as tenders this run.",
+      "notes": "205 new projects added in the past week per the platform, but trade packages (Lendlease/John Holland/Multiplex etc.) require a supplier login; none publicly readable this run.",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-28",
+      "last_seen": "2027-01-01",
       "seen_dates": [
         "2026-11-07",
-        "2026-11-28"
+        "2026-11-28",
+        "2027-01-01"
       ],
-      "seen_count": 2,
+      "seen_count": 3,
       "is_new_in_latest": false,
-      "active_in_latest": false
+      "active_in_latest": true
     },
     {
       "source_name": "City of Parramatta (NSW) - Tenders & Procurement",
@@ -82687,20 +83877,20 @@
       "active_in_latest": false
     },
     {
-      "source_name": "QTenders (QLD Dept of Energy and Public Works) / VendorPanel",
+      "source_name": "QTenders (Queensland Government)",
       "source_url": "https://qtenders.epw.qld.gov.au",
       "source_type": "gov-state",
-      "jurisdiction": "Queensland",
-      "platform": "VendorPanel",
+      "jurisdiction": "QLD",
+      "platform": "QTenders (migrating to VendorPanel)",
       "access_method": "html",
       "feed_or_api_url": null,
       "is_new_source": false,
       "confidence": "high",
-      "how_discovered": "Tier-1 seed re-verified; search results show the live host is now qtenders.epw.qld.gov.au (seed list has qtenders.hpw.qld.gov.au; hpw.qld.gov.au/qtenders also resolves).",
+      "how_discovered": "Canonical seed source; opportunities surfaced via qld2032.com aggregation.",
       "recommended_check_frequency": "daily",
-      "notes": "URL change observed vs seed. Queensland is migrating tender response/documents to VendorPanel (supply.qld.gov.au). Individual QLD opportunities this run (SE004, VP494544, VP535535, CN-27431, VP535339) surfaced only via the QLD2032 aggregator and were NOT captured as tenders (unverified on the buyer portal).",
+      "notes": "Queensland is migrating QTenders to a VendorPanel-based solution via supply.qld.gov.au; check both.",
       "first_seen": "2026-11-23",
-      "last_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
       "seen_dates": [
         "2026-11-23",
         "2026-11-24",
@@ -82718,11 +83908,12 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-26",
-        "2026-12-29"
+        "2026-12-29",
+        "2027-01-01"
       ],
-      "seen_count": 17,
+      "seen_count": 18,
       "is_new_in_latest": false,
-      "active_in_latest": false
+      "active_in_latest": true
     },
     {
       "source_name": "Downer Group — Working with Downer (vendor registration & prequalification via Felix)",
@@ -82912,7 +84103,7 @@
       ],
       "seen_count": 11,
       "is_new_in_latest": false,
-      "active_in_latest": true
+      "active_in_latest": false
     },
     {
       "source_name": "Tenders Tasmania",
@@ -84516,8 +85707,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "source_name": "QTenders (Queensland Government)",
@@ -84538,8 +85729,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "source_name": "Tenders Tasmania",
@@ -84560,8 +85751,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "source_name": "Quotations and Tenders Online (NT)",
@@ -84582,8 +85773,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "source_name": "North East Water — e-tendering (water corporation)",
@@ -84604,8 +85795,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "source_name": "AEMO Services — NSW Electricity Infrastructure Roadmap (Consumer Trustee)",
@@ -84626,8 +85817,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "source_name": "Alpine Resorts Victoria — procurement",
@@ -84648,8 +85839,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "source_name": "Ports Victoria — procurement",
@@ -84670,8 +85861,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "source_name": "Victorian WorkCover Authority (WorkSafe Victoria) — procurement",
@@ -84692,8 +85883,8 @@
         "2026-12-31"
       ],
       "seen_count": 1,
-      "is_new_in_latest": true,
-      "active_in_latest": true
+      "is_new_in_latest": false,
+      "active_in_latest": false
     },
     {
       "source_name": "Broken Hill City Council — tenders (VendorPanel)",
@@ -84712,6 +85903,116 @@
       "last_seen": "2026-12-31",
       "seen_dates": [
         "2026-12-31"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": false,
+      "active_in_latest": false
+    },
+    {
+      "source_name": "Stadiums Queensland — procurement",
+      "source_url": "https://www.stadiums.qld.gov.au",
+      "source_type": "gov-business-enterprise",
+      "jurisdiction": "QLD",
+      "platform": "QTenders/VendorPanel",
+      "access_method": "html",
+      "feed_or_api_url": null,
+      "is_new_source": true,
+      "confidence": "high",
+      "how_discovered": "Two Stadiums Queensland sourcing events (first aid services at Queensland Country Bank Stadium; venue management system at Sleeman Sports Complex) surfaced via the qld2032.com QTenders aggregation; pivoted to the buyer.",
+      "recommended_check_frequency": "weekly",
+      "notes": "Queensland GBE that manages major stadiums; procures via QTenders/VendorPanel. Not previously in the known-source set.",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "QBuild (Queensland Government building & construction)",
+      "source_url": "https://www.epw.qld.gov.au/about/industry/building/qbuild",
+      "source_type": "gov-state",
+      "jurisdiction": "QLD",
+      "platform": "QTenders/VendorPanel",
+      "access_method": "html",
+      "feed_or_api_url": null,
+      "is_new_source": true,
+      "confidence": "high",
+      "how_discovered": "QBuild carport design-and-construct tender at Mount Isa (VP535281) surfaced via qld2032.com; pivoted to the buyer.",
+      "recommended_check_frequency": "weekly",
+      "notes": "Queensland Government's building and construction service; regular construction/maintenance RFx via QTenders/VendorPanel.",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "WA Country Health Service — tenders",
+      "source_url": "https://www.wacountry.health.wa.gov.au",
+      "source_type": "health",
+      "jurisdiction": "WA",
+      "platform": "Tenders WA",
+      "access_method": "html",
+      "feed_or_api_url": null,
+      "is_new_source": true,
+      "confidence": "high",
+      "how_discovered": "Kalgoorlie Health Campus generator installation tender surfaced via WebSearch (GlobalTenders signal); publishes via Tenders WA.",
+      "recommended_check_frequency": "weekly",
+      "notes": "WA regional health service; publishes works/services tenders through Tenders WA.",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "Queensland Parliamentary Service — procurement",
+      "source_url": "https://www.parliament.qld.gov.au",
+      "source_type": "gov-state",
+      "jurisdiction": "QLD",
+      "platform": "QTenders/VendorPanel",
+      "access_method": "html",
+      "feed_or_api_url": null,
+      "is_new_source": true,
+      "confidence": "medium",
+      "how_discovered": "Surfers Paradise electorate office fit-out and relocation tender (VP535572) surfaced via qld2032.com; pivoted to the buyer.",
+      "recommended_check_frequency": "monthly",
+      "notes": "Parliamentary Service procures fit-out/facilities works via QTenders/VendorPanel. Lower-frequency buyer.",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
+      ],
+      "seen_count": 1,
+      "is_new_in_latest": true,
+      "active_in_latest": true
+    },
+    {
+      "source_name": "NT Quotations and Tenders Online (QTOL)",
+      "source_url": "https://tendersonline.nt.gov.au/Tender/List",
+      "source_type": "gov-state",
+      "jurisdiction": "NT",
+      "platform": "QTOL",
+      "access_method": "html",
+      "feed_or_api_url": null,
+      "is_new_source": false,
+      "confidence": "high",
+      "how_discovered": "Canonical seed source; several current listings surfaced via WebSearch.",
+      "recommended_check_frequency": "daily",
+      "notes": "Most active Tier-1 portal this run; multiple January 2027 closings captured at headline level.",
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "seen_dates": [
+        "2027-01-01"
       ],
       "seen_count": 1,
       "is_new_in_latest": true,
